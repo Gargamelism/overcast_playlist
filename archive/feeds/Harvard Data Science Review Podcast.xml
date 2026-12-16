@@ -1,11 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?><!-- generator="podbean/5.5" -->
 <rss version="2.0"
      xmlns:content="http://purl.org/rss/1.0/modules/content/"
-     xmlns:wfw="http://wellformedweb.org/CommentAPI/"
-     xmlns:dc="http://purl.org/dc/elements/1.1/"
      xmlns:atom="http://www.w3.org/2005/Atom"
      xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
-     xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0"
      xmlns:spotify="http://www.spotify.com/ns/rss"
      xmlns:podcast="https://podcastindex.org/namespace/1.0"
     xmlns:media="http://search.yahoo.com/mrss/">
@@ -15,7 +12,7 @@
     <atom:link href="https://feed.podbean.com/HDSR/feed.xml" rel="self" type="application/rss+xml"/>
     <link>https://HDSR.podbean.com</link>
     <description>Brought to you by the award winning journal, Harvard Data Science Review, our podcast highlights news, policy, and business through the lens of data science. Each episode is a “case study” into how data is used to lead, mislead, manipulate, and inform the important decisions facing us today.</description>
-    <pubDate>Sun, 31 May 2026 20:36:54 -0400</pubDate>
+    <pubDate>Mon, 30 Nov 2026 16:30:50 -0500</pubDate>
     <generator>https://podbean.com/?v=5.5</generator>
     <language>en</language>
         <copyright>Copyright 2021 All rights reserved.</copyright>
@@ -41,6 +38,261 @@
         <width>144</width>
         <height>144</height>
     </image>
+    <item>
+        <title>Co-Evolving With AI: A Cautionary Evolutionary Tale by Andrew Lo</title>
+        <itunes:title>Co-Evolving With AI: A Cautionary Evolutionary Tale by Andrew Lo</itunes:title>
+        <link>https://HDSR.podbean.com/e/co-evolving-with-ai-a-cautionary-evolutionary-tale-by-andrew-lo/</link>
+                    <comments>https://HDSR.podbean.com/e/co-evolving-with-ai-a-cautionary-evolutionary-tale-by-andrew-lo/#comments</comments>        <pubDate>Mon, 30 Nov 2026 16:30:50 -0500</pubDate>
+        <guid isPermaLink="false">HDSR.podbean.com/eb03baa6-fc63-354f-8c68-7d6639188f82</guid>
+                                    <description><![CDATA[<p>As artificial intelligence becomes increasingly capable and autonomous, how will humans and AI evolve together? In this month’s episode of the Harvard Data Science Review Podcast, we welcome back Andrew W. Lo, professor at the MIT Sloan School of Management and director of the MIT Laboratory for Financial Engineering.</p>
+<p> </p>
+<p>Drawing on his pioneering work on the adaptive markets hypothesis, Lo brings perspectives from evolutionary biology, economics, and human behavior to some of the most pressing questions surrounding AI. Should we think of AI as an evolving species rather than simply a technological tool? What can evolutionary biology teach us about AI safety? And what conditions might enable humans and AI to coexist and thrive together?</p>
+<p> </p>
+<p>Balancing caution with optimism, Lo reflects on AI’s extraordinary potential to address some of humanity’s greatest challenges—and our collective responsibility to guide its development. The conversation challenges conventional thinking about AI and invites us to reconsider our future alongside it.</p>
+<p> </p>
+<p>Our guest:</p>
+<ul>
+<li>Andrew W. Lo is the Charles E. and Susan T. Harris Professor at the MIT Sloan School of Management and the director of MIT's Laboratory for Financial Engineering. He is also a principal investigator at the Computer Science and Artificial Intelligence Laboratory (CSAIL), an affiliated faculty of the Department of Electrical Engineering and Computer Science, a member of the Operations Research Center (ORC) and the Institute for Data, Systems, and Society (IDSS), all at MIT.  </li>
+</ul>
+<p> </p>
+]]></description>
+                                                            <content:encoded><![CDATA[<p>As artificial intelligence becomes increasingly capable and autonomous, how will humans and AI evolve together? In this month’s episode of the <em>Harvard Data Science Review </em>Podcast, we welcome back Andrew W. Lo, professor at the MIT Sloan School of Management and director of the MIT Laboratory for Financial Engineering.</p>
+<p> </p>
+<p>Drawing on his pioneering work on the adaptive markets hypothesis, Lo brings perspectives from evolutionary biology, economics, and human behavior to some of the most pressing questions surrounding AI. Should we think of AI as an evolving species rather than simply a technological tool? What can evolutionary biology teach us about AI safety? And what conditions might enable humans and AI to coexist and thrive together?</p>
+<p> </p>
+<p>Balancing caution with optimism, Lo reflects on AI’s extraordinary potential to address some of humanity’s greatest challenges—and our collective responsibility to guide its development. The conversation challenges conventional thinking about AI and invites us to reconsider our future alongside it.</p>
+<p> </p>
+<p>Our guest:</p>
+<ul>
+<li>Andrew W. Lo is the Charles E. and Susan T. Harris Professor at the MIT Sloan School of Management and the director of MIT's Laboratory for Financial Engineering. He is also a principal investigator at the Computer Science and Artificial Intelligence Laboratory (CSAIL), an affiliated faculty of the Department of Electrical Engineering and Computer Science, a member of the Operations Research Center (ORC) and the Institute for Data, Systems, and Society (IDSS), all at MIT.  </li>
+</ul>
+<p> </p>
+]]></content:encoded>
+                                    
+        <enclosure url="https://mcdn.podbean.com/mf/web/s2wv8kkp4kbh45vh/HDSR_AndrewLo_V2_FInal_-16LUFS.mp3" length="56919183" type="audio/mpeg"/>
+        <itunes:summary><![CDATA[As artificial intelligence becomes increasingly capable and autonomous, how will humans and AI evolve together? In this month’s episode of the Harvard Data Science Review Podcast, we welcome back Andrew W. Lo, professor at the MIT Sloan School of Management and director of the MIT Laboratory for Financial Engineering.
+ 
+Drawing on his pioneering work on the adaptive markets hypothesis, Lo brings perspectives from evolutionary biology, economics, and human behavior to some of the most pressing questions surrounding AI. Should we think of AI as an evolving species rather than simply a technological tool? What can evolutionary biology teach us about AI safety? And what conditions might enable humans and AI to coexist and thrive together?
+ 
+Balancing caution with optimism, Lo reflects on AI’s extraordinary potential to address some of humanity’s greatest challenges—and our collective responsibility to guide its development. The conversation challenges conventional thinking about AI and invites us to reconsider our future alongside it.
+ 
+Our guest:
+
+Andrew W. Lo is the Charles E. and Susan T. Harris Professor at the MIT Sloan School of Management and the director of MIT's Laboratory for Financial Engineering. He is also a principal investigator at the Computer Science and Artificial Intelligence Laboratory (CSAIL), an affiliated faculty of the Department of Electrical Engineering and Computer Science, a member of the Operations Research Center (ORC) and the Institute for Data, Systems, and Society (IDSS), all at MIT.  
+
+ ]]></itunes:summary>
+        <itunes:author>Harvard Data Science Review</itunes:author>
+        <itunes:explicit>false</itunes:explicit>
+        <itunes:block>No</itunes:block>
+        <itunes:duration>2369</itunes:duration>
+                <itunes:episode>71</itunes:episode>
+        <itunes:episodeType>full</itunes:episodeType>
+            </item>
+    <item>
+        <title>Diving Into Data: Stories of Data-Inspired Journeys and Destinations</title>
+        <itunes:title>Diving Into Data: Stories of Data-Inspired Journeys and Destinations</itunes:title>
+        <link>https://HDSR.podbean.com/e/diving-into-data-stories-of-data-inspired-journeys-and-destinations/</link>
+                    <comments>https://HDSR.podbean.com/e/diving-into-data-stories-of-data-inspired-journeys-and-destinations/#comments</comments>        <pubDate>Fri, 30 Oct 2026 15:47:35 -0400</pubDate>
+        <guid isPermaLink="false">HDSR.podbean.com/efb05794-27ab-36c5-ad52-7b36ae9a49f0</guid>
+                                    <description><![CDATA[<p>What stories can data tell us—and what can we learn from the process of uncovering them? In this month’s episode of the Harvard Data Science Review Podcast, we speak with statistician Radu V. Craiu, the new editor of HDSR’s Diving Into Data column, about the power of data to reveal surprising insights and the challenges of turning complex analyses into meaningful discoveries.</p>
+<p>Drawing on his research in statistical methodology and collaborations across fields such as genetics, astronomy, and demography, Craiu explores the importance of asking the right questions, recognizing the limitations of data, and learning from both successful analyses and those that don't go as planned. He also reflects on how artificial intelligence is reshaping the role of statisticians and why human judgment and statistical inference remain essential.</p>
+<p>The conversation also introduces Craiu’s vision for <a href='https://hdsr.mitpress.mit.edu/diving-into-data'>Diving Into Data</a>, a column dedicated to making the often-hidden stories behind data science more accessible. In his <a href='https://doi.org/10.1162/99608f92.40aced1c'>call for submissions</a>, published in HDSR’s Fall 2026 issue (8.4), Craiu invites researchers and practitioners to share the discoveries, challenges, decisions, and even failures that shape their work with data, offering readers a glimpse into the process of data science.</p>
+<p>Our guest:</p>
+<ul>
+<li style="font-weight:400;">Radu V. Craiu is a professor of statistical sciences at the University of Toronto and the editor of HDSR’s Diving Into Data column. His research interests span computational methods in statistics, especially, Markov chain Monte Carlo algorithms (MCMC), Bayesian inference, copula models, model selection procedures, and statistical genetics.</li>
+</ul>
+<p> </p>
+]]></description>
+                                                            <content:encoded><![CDATA[<p>What stories can data tell us—and what can we learn from the process of uncovering them? In this month’s episode of the <em>Harvard Data Science Review </em>Podcast, we speak with statistician Radu V. Craiu, the new editor of <em>HDSR</em>’s Diving Into Data column, about the power of data to reveal surprising insights and the challenges of turning complex analyses into meaningful discoveries.</p>
+<p>Drawing on his research in statistical methodology and collaborations across fields such as genetics, astronomy, and demography, Craiu explores the importance of asking the right questions, recognizing the limitations of data, and learning from both successful analyses and those that don't go as planned. He also reflects on how artificial intelligence is reshaping the role of statisticians and why human judgment and statistical inference remain essential.</p>
+<p>The conversation also introduces Craiu’s vision for <a href='https://hdsr.mitpress.mit.edu/diving-into-data'>Diving Into Data</a>, a column dedicated to making the often-hidden stories behind data science more accessible. In his <a href='https://doi.org/10.1162/99608f92.40aced1c'>call for submissions</a>, published in <em>HDSR’</em>s Fall 2026 issue (8.4), Craiu invites researchers and practitioners to share the discoveries, challenges, decisions, and even failures that shape their work with data, offering readers a glimpse into the process of data science.</p>
+<p>Our guest:</p>
+<ul>
+<li style="font-weight:400;">Radu V. Craiu is a professor of statistical sciences at the University of Toronto and the editor of <em>HDSR</em>’s Diving Into Data column. His research interests span computational methods in statistics, especially, Markov chain Monte Carlo algorithms (MCMC), Bayesian inference, copula models, model selection procedures, and statistical genetics.</li>
+</ul>
+<p> </p>
+]]></content:encoded>
+                                    
+        <enclosure url="https://mcdn.podbean.com/mf/web/kxhj57ynxcqmfvk8/Final_HDSR_Radu_102026_-16LUFS.mp3" length="31864603" type="audio/mpeg"/>
+        <itunes:summary><![CDATA[What stories can data tell us—and what can we learn from the process of uncovering them? In this month’s episode of the Harvard Data Science Review Podcast, we speak with statistician Radu V. Craiu, the new editor of HDSR’s Diving Into Data column, about the power of data to reveal surprising insights and the challenges of turning complex analyses into meaningful discoveries.
+Drawing on his research in statistical methodology and collaborations across fields such as genetics, astronomy, and demography, Craiu explores the importance of asking the right questions, recognizing the limitations of data, and learning from both successful analyses and those that don't go as planned. He also reflects on how artificial intelligence is reshaping the role of statisticians and why human judgment and statistical inference remain essential.
+The conversation also introduces Craiu’s vision for Diving Into Data, a column dedicated to making the often-hidden stories behind data science more accessible. In his call for submissions, published in HDSR’s Fall 2026 issue (8.4), Craiu invites researchers and practitioners to share the discoveries, challenges, decisions, and even failures that shape their work with data, offering readers a glimpse into the process of data science.
+Our guest:
+
+Radu V. Craiu is a professor of statistical sciences at the University of Toronto and the editor of HDSR’s Diving Into Data column. His research interests span computational methods in statistics, especially, Markov chain Monte Carlo algorithms (MCMC), Bayesian inference, copula models, model selection procedures, and statistical genetics.
+
+ ]]></itunes:summary>
+        <itunes:author>Harvard Data Science Review</itunes:author>
+        <itunes:explicit>false</itunes:explicit>
+        <itunes:block>No</itunes:block>
+        <itunes:duration>1325</itunes:duration>
+                <itunes:episode>70</itunes:episode>
+        <itunes:episodeType>full</itunes:episodeType>
+            </item>
+    <item>
+        <title>From Polling to Prediction Markets: How Reliable Can We Predict Elections?</title>
+        <itunes:title>From Polling to Prediction Markets: How Reliable Can We Predict Elections?</itunes:title>
+        <link>https://HDSR.podbean.com/e/from-polling-to-prediction-markets-how-reliable-can-we-predict-elections/</link>
+                    <comments>https://HDSR.podbean.com/e/from-polling-to-prediction-markets-how-reliable-can-we-predict-elections/#comments</comments>        <pubDate>Thu, 01 Oct 2026 11:59:03 -0400</pubDate>
+        <guid isPermaLink="false">HDSR.podbean.com/ce165612-6de3-3efb-823b-576ac573d20a</guid>
+                                    <description><![CDATA[<p>This latest episode of the Harvard Data Science Review Podcast takes a closer look at election polling: how polls are conducted, what they can tell us about voters, and why measuring public opinion has become increasingly challenging. In advance of the Harvard Political Analytics 2026 conference, hosts Liberty Vittert Capito and Xiao-Li Meng are joined by two conference speakers: Anthony Salvanto, CBS News’s director of elections and surveys, and Michael A. Bailey, author of Polling at a Crossroads: Rethinking Modern Survey Research.</p>
+<p>From declining response rates and changing turnout patterns to weighting, online panels, and election-night projections, Salvanto and Bailey explore what goes on behind the numbers—and why modern pollsters are increasingly also modelers. They discuss the assumptions and human judgment embedded in polling, the importance of data quality, and the challenge of measuring and communicating uncertainty when traditional measures such as the margin of error tell only part of the story.</p>
+<p>The conversation also considers the growing role of prediction markets and what they can—and cannot—add to our understanding of elections and public opinion. Ultimately, the episode asks a larger question: In a rapidly changing polling landscape, how can researchers and the public better understand what the numbers really mean?</p>
+<p>Our guests:</p>
+<ul>
+<li style="font-weight:400;">Michael A. Bailey is the Colonel William J. Walsh Professor of American Government in the Department of Government and McCourt School of Public Policy at Georgetown University. His research focuses on applying statistical techniques to answering questions at the intersection of political science, policy, law, and economics.</li>
+<li style="font-weight:400;">Anthony Salvanto is the executive director of elections and surveys at CBS News. He oversees the CBS News Poll and all surveys across topics and heads the CBS News Decision Desk that estimates outcomes on election nights. </li>
+</ul>
+]]></description>
+                                                            <content:encoded><![CDATA[<p>This latest episode of the <em>Harvard Data Science Review </em>Podcast takes a closer look at election polling: how polls are conducted, what they can tell us about voters, and why measuring public opinion has become increasingly challenging. In advance of the Harvard Political Analytics 2026 conference, hosts Liberty Vittert Capito and Xiao-Li Meng are joined by two conference speakers: Anthony Salvanto, CBS News’s director of elections and surveys, and Michael A. Bailey, author of <em>Polling at a Crossroads: Rethinking Modern Survey Research</em>.</p>
+<p>From declining response rates and changing turnout patterns to weighting, online panels, and election-night projections, Salvanto and Bailey explore what goes on behind the numbers—and why modern pollsters are increasingly also modelers. They discuss the assumptions and human judgment embedded in polling, the importance of data quality, and the challenge of measuring and communicating uncertainty when traditional measures such as the margin of error tell only part of the story.</p>
+<p>The conversation also considers the growing role of prediction markets and what they can—and cannot—add to our understanding of elections and public opinion. Ultimately, the episode asks a larger question: In a rapidly changing polling landscape, how can researchers and the public better understand what the numbers really mean?</p>
+<p>Our guests:</p>
+<ul>
+<li style="font-weight:400;">Michael A. Bailey is the Colonel William J. Walsh Professor of American Government in the Department of Government and McCourt School of Public Policy at Georgetown University. His research focuses on applying statistical techniques to answering questions at the intersection of political science, policy, law, and economics.</li>
+<li style="font-weight:400;">Anthony Salvanto is the executive director of elections and surveys at CBS News. He oversees the CBS News Poll and all surveys across topics and heads the CBS News Decision Desk that estimates outcomes on election nights. </li>
+</ul>
+]]></content:encoded>
+                                    
+        <enclosure url="https://mcdn.podbean.com/mf/web/3pzspfifc2kwxps4/NEW_HDSR_Polling_Final_-18LUFS.mp3" length="51831899" type="audio/mpeg"/>
+        <itunes:summary><![CDATA[This latest episode of the Harvard Data Science Review Podcast takes a closer look at election polling: how polls are conducted, what they can tell us about voters, and why measuring public opinion has become increasingly challenging. In advance of the Harvard Political Analytics 2026 conference, hosts Liberty Vittert Capito and Xiao-Li Meng are joined by two conference speakers: Anthony Salvanto, CBS News’s director of elections and surveys, and Michael A. Bailey, author of Polling at a Crossroads: Rethinking Modern Survey Research.
+From declining response rates and changing turnout patterns to weighting, online panels, and election-night projections, Salvanto and Bailey explore what goes on behind the numbers—and why modern pollsters are increasingly also modelers. They discuss the assumptions and human judgment embedded in polling, the importance of data quality, and the challenge of measuring and communicating uncertainty when traditional measures such as the margin of error tell only part of the story.
+The conversation also considers the growing role of prediction markets and what they can—and cannot—add to our understanding of elections and public opinion. Ultimately, the episode asks a larger question: In a rapidly changing polling landscape, how can researchers and the public better understand what the numbers really mean?
+Our guests:
+
+Michael A. Bailey is the Colonel William J. Walsh Professor of American Government in the Department of Government and McCourt School of Public Policy at Georgetown University. His research focuses on applying statistical techniques to answering questions at the intersection of political science, policy, law, and economics.
+Anthony Salvanto is the executive director of elections and surveys at CBS News. He oversees the CBS News Poll and all surveys across topics and heads the CBS News Decision Desk that estimates outcomes on election nights. 
+]]></itunes:summary>
+        <itunes:author>Harvard Data Science Review</itunes:author>
+        <itunes:explicit>false</itunes:explicit>
+        <itunes:block>No</itunes:block>
+        <itunes:duration>2158</itunes:duration>
+                <itunes:episode>69</itunes:episode>
+        <itunes:episodeType>full</itunes:episodeType>
+            </item>
+    <item>
+        <title>The Impact of AI on Podcasts: From Linear Digression to SuperDataScience</title>
+        <itunes:title>The Impact of AI on Podcasts: From Linear Digression to SuperDataScience</itunes:title>
+        <link>https://HDSR.podbean.com/e/the-impact-of-ai-on-podcasts-from-linear-digression-to-superdatascience/</link>
+                    <comments>https://HDSR.podbean.com/e/the-impact-of-ai-on-podcasts-from-linear-digression-to-superdatascience/#comments</comments>        <pubDate>Mon, 31 Aug 2026 15:28:40 -0400</pubDate>
+        <guid isPermaLink="false">HDSR.podbean.com/e321831e-cd17-3313-a490-2037a0a79a3c</guid>
+                                    <description><![CDATA[<p>This month’s episode of the Harvard Data Science Review Podcast turns the microphone on two people who regularly bring data science, machine learning, and AI to podcast audiences: Katie Malone, host of Linear Digressions, and Jon Krohn, host of SuperDataScience and co-founder and CEO of AI software company Y Carrot. They join us to explore how AI is transforming not only what podcasters talk about, but how podcasts are researched, produced, and shared.</p>
+<p>From using AI as a research partner and production “sidecar” to generating episode summaries, newsletters, and animated video, Malone and Krohn share where AI adds real value and where they deliberately keep humans in control. The conversation tackles questions of authenticity, transparency, authorship, and trust, as well as the potential of AI-generated podcasts as personalized tools for learning.</p>
+<p>Looking ahead, they consider how AI may reshape podcasting itself: making production easier and more powerful while raising new questions about creativity, human connection, and what audiences will value when anyone can generate professional-quality content on demand.</p>
+<p>Our guests:</p>
+<ul>
+<li style="font-weight:400;">Katie Malone is the host of Linear Digressions, a podcast about data science, machine learning, and AI. She's a physicist by background and has worked as a data scientist in startups, high-growth tech and enterprises, as well as teaching, speaking, and writing about AI.</li>
+<li style="font-weight:400;">Jon Krohn is co-founder and CEO of the AI-software company Y Carrot, author of Deep Learning Illustrated and host of SuperDataScience, the data science industry's most listened-to podcast. He holds a PhD in machine learning from Oxford and an adjunct faculty role at Tulane University.</li>
+</ul>
+]]></description>
+                                                            <content:encoded><![CDATA[<p>This month’s episode of the <em>Harvard Data Science Review </em>Podcast turns the microphone on two people who regularly bring data science, machine learning, and AI to podcast audiences: Katie Malone, host of <em>Linear Digressions</em>, and Jon Krohn, host of <em>SuperDataScience</em> and co-founder and CEO of AI software company Y Carrot. They join us to explore how AI is transforming not only what podcasters talk about, but how podcasts are researched, produced, and shared.</p>
+<p>From using AI as a research partner and production “sidecar” to generating episode summaries, newsletters, and animated video, Malone and Krohn share where AI adds real value and where they deliberately keep humans in control. The conversation tackles questions of authenticity, transparency, authorship, and trust, as well as the potential of AI-generated podcasts as personalized tools for learning.</p>
+<p>Looking ahead, they consider how AI may reshape podcasting itself: making production easier and more powerful while raising new questions about creativity, human connection, and what audiences will value when anyone can generate professional-quality content on demand.</p>
+<p>Our guests:</p>
+<ul>
+<li style="font-weight:400;">Katie Malone is the host of <em>Linear Digression</em>s, a podcast about data science, machine learning, and AI. She's a physicist by background and has worked as a data scientist in startups, high-growth tech and enterprises, as well as teaching, speaking, and writing about AI.</li>
+<li style="font-weight:400;">Jon Krohn is co-founder and CEO of the AI-software company Y Carrot, author of <em>Deep Learning Illustrated</em> and host of <em>SuperDataScience</em>, the data science industry's most listened-to podcast. He holds a PhD in machine learning from Oxford and an adjunct faculty role at Tulane University.</li>
+</ul>
+]]></content:encoded>
+                                    
+        <enclosure url="https://mcdn.podbean.com/mf/web/i7azzbvm876qztsc/HDSR_August_Final_-16LUFS.mp3" length="41725464" type="audio/mpeg"/>
+        <itunes:summary><![CDATA[This month’s episode of the Harvard Data Science Review Podcast turns the microphone on two people who regularly bring data science, machine learning, and AI to podcast audiences: Katie Malone, host of Linear Digressions, and Jon Krohn, host of SuperDataScience and co-founder and CEO of AI software company Y Carrot. They join us to explore how AI is transforming not only what podcasters talk about, but how podcasts are researched, produced, and shared.
+From using AI as a research partner and production “sidecar” to generating episode summaries, newsletters, and animated video, Malone and Krohn share where AI adds real value and where they deliberately keep humans in control. The conversation tackles questions of authenticity, transparency, authorship, and trust, as well as the potential of AI-generated podcasts as personalized tools for learning.
+Looking ahead, they consider how AI may reshape podcasting itself: making production easier and more powerful while raising new questions about creativity, human connection, and what audiences will value when anyone can generate professional-quality content on demand.
+Our guests:
+
+Katie Malone is the host of Linear Digressions, a podcast about data science, machine learning, and AI. She's a physicist by background and has worked as a data scientist in startups, high-growth tech and enterprises, as well as teaching, speaking, and writing about AI.
+Jon Krohn is co-founder and CEO of the AI-software company Y Carrot, author of Deep Learning Illustrated and host of SuperDataScience, the data science industry's most listened-to podcast. He holds a PhD in machine learning from Oxford and an adjunct faculty role at Tulane University.
+]]></itunes:summary>
+        <itunes:author>Harvard Data Science Review</itunes:author>
+        <itunes:explicit>false</itunes:explicit>
+        <itunes:block>No</itunes:block>
+        <itunes:duration>1737</itunes:duration>
+                <itunes:episode>68</itunes:episode>
+        <itunes:episodeType>full</itunes:episodeType>
+            </item>
+    <item>
+        <title>Active Industrial Learning: What We've Learned—and What We'd Like to Learn From You</title>
+        <itunes:title>Active Industrial Learning: What We've Learned—and What We'd Like to Learn From You</itunes:title>
+        <link>https://HDSR.podbean.com/e/active-industrial-learning-what-weve-learned%e2%80%94and-what-wed-like-to-learn-from-you/</link>
+                    <comments>https://HDSR.podbean.com/e/active-industrial-learning-what-weve-learned%e2%80%94and-what-wed-like-to-learn-from-you/#comments</comments>        <pubDate>Mon, 27 Jul 2026 14:10:57 -0400</pubDate>
+        <guid isPermaLink="false">HDSR.podbean.com/e089f709-b0a3-3eeb-8d2c-8784e68e082c</guid>
+                                    <description><![CDATA[<p>This month’s episode of the Harvard Data Science Review Podcast takes listeners behind the scenes of <a href='https://hdsr.mitpress.mit.edu/active-industrial-learning'>Active Industrial Learning,</a> HDSR’s column exploring how data science and AI are applied in real organizations. We speak with column co-editors Hamit Hamutcu and Miguel Paredes about the challenges of translating data science theory into practical business impact.</p>
+<p>Drawing on their experiences working with industry leaders, they discuss data and AI literacy, responsible AI, organizational transformation, and the critical role of leadership in successful AI initiatives. The conversation also explores the future of enterprise AI, the value of cross-disciplinary collaboration, and how Active Industrial Learning is evolving to showcase lessons from business, education, the arts, and beyond.</p>
+<p>Whether you're leading AI initiatives, building data-driven organizations, or simply interested in how AI succeeds in practice, this episode offers valuable insights into the people, processes, and perspectives shaping the future of applied data science.</p>
+<p>Our guests:</p>
+<ul>
+<li style="font-weight:400;">Hamit Hamutcu is the founder of AIxEd, an AI in education event and ecosystem initiative; a co-founder of Elements, a data skills assessment platform; and a former senior advisor at the Institute for Experiential AI at Northeastern University.  He is also co-editor of HDSR’s Active Industrial Learning column.</li>
+<li style="font-weight:400;">Miguel Paredes is a senior AI executive, adviser, and consultant, a venture partner at Silicon Foundry, an AI Executive Fellow at Harvard Business School, and a fellow/adviser for the AI Fund and Milemark Capital, two AI-focused venture capitals. He is also co-editor of HDSR’s Active Industrial Learning column.</li>
+</ul>
+]]></description>
+                                                            <content:encoded><![CDATA[<p>This month’s episode of the <em>Harvard Data Science Review </em>Podcast takes listeners behind the scenes of <a href='https://hdsr.mitpress.mit.edu/active-industrial-learning'>Active Industrial Learning,</a> <em>HDSR</em>’s column exploring how data science and AI are applied in real organizations. We speak with column co-editors Hamit Hamutcu and Miguel Paredes about the challenges of translating data science theory into practical business impact.</p>
+<p>Drawing on their experiences working with industry leaders, they discuss data and AI literacy, responsible AI, organizational transformation, and the critical role of leadership in successful AI initiatives. The conversation also explores the future of enterprise AI, the value of cross-disciplinary collaboration, and how Active Industrial Learning is evolving to showcase lessons from business, education, the arts, and beyond.</p>
+<p>Whether you're leading AI initiatives, building data-driven organizations, or simply interested in how AI succeeds in practice, this episode offers valuable insights into the people, processes, and perspectives shaping the future of applied data science.</p>
+<p>Our guests:</p>
+<ul>
+<li style="font-weight:400;">Hamit Hamutcu is the founder of AIxEd, an AI in education event and ecosystem initiative; a co-founder of Elements, a data skills assessment platform; and a former senior advisor at the Institute for Experiential AI at Northeastern University.  He is also co-editor of <em>HDSR</em>’s Active Industrial Learning column.</li>
+<li style="font-weight:400;">Miguel Paredes is a senior AI executive, adviser, and consultant, a venture partner at Silicon Foundry, an AI Executive Fellow at Harvard Business School, and a fellow/adviser for the AI Fund and Milemark Capital, two AI-focused venture capitals. He is also co-editor of <em>HDSR</em>’s Active Industrial Learning column.</li>
+</ul>
+]]></content:encoded>
+                                    
+        <enclosure url="https://mcdn.podbean.com/mf/web/t3vqmw3migvig6xk/072026_HDSR_Final_MIx_-18LUFS8f26z.mp3" length="43708448" type="audio/mpeg"/>
+        <itunes:summary><![CDATA[This month’s episode of the Harvard Data Science Review Podcast takes listeners behind the scenes of Active Industrial Learning, HDSR’s column exploring how data science and AI are applied in real organizations. We speak with column co-editors Hamit Hamutcu and Miguel Paredes about the challenges of translating data science theory into practical business impact.
+Drawing on their experiences working with industry leaders, they discuss data and AI literacy, responsible AI, organizational transformation, and the critical role of leadership in successful AI initiatives. The conversation also explores the future of enterprise AI, the value of cross-disciplinary collaboration, and how Active Industrial Learning is evolving to showcase lessons from business, education, the arts, and beyond.
+Whether you're leading AI initiatives, building data-driven organizations, or simply interested in how AI succeeds in practice, this episode offers valuable insights into the people, processes, and perspectives shaping the future of applied data science.
+Our guests:
+
+Hamit Hamutcu is the founder of AIxEd, an AI in education event and ecosystem initiative; a co-founder of Elements, a data skills assessment platform; and a former senior advisor at the Institute for Experiential AI at Northeastern University.  He is also co-editor of HDSR’s Active Industrial Learning column.
+Miguel Paredes is a senior AI executive, adviser, and consultant, a venture partner at Silicon Foundry, an AI Executive Fellow at Harvard Business School, and a fellow/adviser for the AI Fund and Milemark Capital, two AI-focused venture capitals. He is also co-editor of HDSR’s Active Industrial Learning column.
+]]></itunes:summary>
+        <itunes:author>Harvard Data Science Review</itunes:author>
+        <itunes:explicit>false</itunes:explicit>
+        <itunes:block>No</itunes:block>
+        <itunes:duration>1819</itunes:duration>
+                <itunes:episode>67</itunes:episode>
+        <itunes:episodeType>full</itunes:episodeType>
+            </item>
+    <item>
+        <title>Recreations in Randomness: From Glicko Rating to World Cup</title>
+        <itunes:title>Recreations in Randomness: From Glicko Rating to World Cup</itunes:title>
+        <link>https://HDSR.podbean.com/e/recreations-in-randomness-from-glicko-rating-to-world-cup/</link>
+                    <comments>https://HDSR.podbean.com/e/recreations-in-randomness-from-glicko-rating-to-world-cup/#comments</comments>        <pubDate>Tue, 30 Jun 2026 11:42:59 -0400</pubDate>
+        <guid isPermaLink="false">HDSR.podbean.com/f3f5756d-7fdf-3d56-92c9-28291f6646a4</guid>
+                                    <description><![CDATA[<p>This month’s episode of the Harvard Data Science Review Podcast explores the rapidly evolving world of sports analytics and how advances in data science are transforming the way we understand competition. We are joined by Harvard statistician Mark Glickman, creator of the Glicko rating system, and sports statistician Stephanie Kovalchik to discuss the technologies, models, and data driving modern sports.</p>
+<p>From real-time player tracking and probabilistic rating systems to AI-assisted coaching and predictive modeling, the conversation examines how statistical methods continue to shape decision-making on and off the field. Glickman and Kovalchik also explore why traditional statistical models remain central to sports analytics, how access to high-quality data continues to limit innovation, and what emerging AI tools may—and may not—bring to the future of the field.</p>
+<p>The episode concludes with a look at <a href='https://hdsr.mitpress.mit.edu/recreations-in-randomness'>Recreations in Randomness</a>, HDSR’s column on the many ways data science enriches our recreational lives, and an invitation for readers to contribute new perspectives on the growing role of data in sports, hobbies, and beyond.</p>
+<p>Our guests:</p>
+<ul>
+<li style="font-weight:400;">Mark Glickman is a senior lecturer on statistics at Harvard University; a senior statistician at the Center for Healthcare Organization and Implementation Research (CHOIR), a Veterans Administration Center of Innovation; and co-editor of HDSR’s Recreations in Randomness column.</li>
+<li style="font-weight:400;">Stephanie Kovalchik is a senior manager of data science at Teamworks, where she develops data-driven solutions to enhance athlete performance and decision-making. She is also co-editor of HDSR’s Recreations in Randomness column.</li>
+</ul>
+]]></description>
+                                                            <content:encoded><![CDATA[<p>This month’s episode of the <em>Harvard Data Science Review </em>Podcast explores the rapidly evolving world of sports analytics and how advances in data science are transforming the way we understand competition. We are joined by Harvard statistician Mark Glickman, creator of the Glicko rating system, and sports statistician Stephanie Kovalchik to discuss the technologies, models, and data driving modern sports.</p>
+<p>From real-time player tracking and probabilistic rating systems to AI-assisted coaching and predictive modeling, the conversation examines how statistical methods continue to shape decision-making on and off the field. Glickman and Kovalchik also explore why traditional statistical models remain central to sports analytics, how access to high-quality data continues to limit innovation, and what emerging AI tools may—and may not—bring to the future of the field.</p>
+<p>The episode concludes with a look at <a href='https://hdsr.mitpress.mit.edu/recreations-in-randomness'>Recreations in Randomness</a>, <em>HDSR</em>’s column on the many ways data science enriches our recreational lives, and an invitation for readers to contribute new perspectives on the growing role of data in sports, hobbies, and beyond.</p>
+<p>Our guests:</p>
+<ul>
+<li style="font-weight:400;">Mark Glickman is a senior lecturer on statistics at Harvard University; a senior statistician at the Center for Healthcare Organization and Implementation Research (CHOIR), a Veterans Administration Center of Innovation; and co-editor of <em>HDSR’s </em>Recreations in Randomness column.</li>
+<li style="font-weight:400;">Stephanie Kovalchik is a senior manager of data science at Teamworks, where she develops data-driven solutions to enhance athlete performance and decision-making. She is also co-editor of <em>HDSR’s </em>Recreations in Randomness column.</li>
+</ul>
+]]></content:encoded>
+                                    
+        <enclosure url="https://mcdn.podbean.com/mf/web/scu6s3vnw9e7mai2/HDSR_062026_v1_-16.mp3" length="57575193" type="audio/mpeg"/>
+        <itunes:summary><![CDATA[This month’s episode of the Harvard Data Science Review Podcast explores the rapidly evolving world of sports analytics and how advances in data science are transforming the way we understand competition. We are joined by Harvard statistician Mark Glickman, creator of the Glicko rating system, and sports statistician Stephanie Kovalchik to discuss the technologies, models, and data driving modern sports.
+From real-time player tracking and probabilistic rating systems to AI-assisted coaching and predictive modeling, the conversation examines how statistical methods continue to shape decision-making on and off the field. Glickman and Kovalchik also explore why traditional statistical models remain central to sports analytics, how access to high-quality data continues to limit innovation, and what emerging AI tools may—and may not—bring to the future of the field.
+The episode concludes with a look at Recreations in Randomness, HDSR’s column on the many ways data science enriches our recreational lives, and an invitation for readers to contribute new perspectives on the growing role of data in sports, hobbies, and beyond.
+Our guests:
+
+Mark Glickman is a senior lecturer on statistics at Harvard University; a senior statistician at the Center for Healthcare Organization and Implementation Research (CHOIR), a Veterans Administration Center of Innovation; and co-editor of HDSR’s Recreations in Randomness column.
+Stephanie Kovalchik is a senior manager of data science at Teamworks, where she develops data-driven solutions to enhance athlete performance and decision-making. She is also co-editor of HDSR’s Recreations in Randomness column.
+]]></itunes:summary>
+        <itunes:author>Harvard Data Science Review</itunes:author>
+        <itunes:explicit>false</itunes:explicit>
+        <itunes:block>No</itunes:block>
+        <itunes:duration>2397</itunes:duration>
+                <itunes:episode>66</itunes:episode>
+        <itunes:episodeType>full</itunes:episodeType>
+            </item>
     <item>
         <title>The Judgment of Paris at 50: Wine, Wisdom, and What We Still Don’t Know</title>
         <itunes:title>The Judgment of Paris at 50: Wine, Wisdom, and What We Still Don’t Know</itunes:title>
