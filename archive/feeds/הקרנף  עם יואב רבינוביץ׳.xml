@@ -8,7 +8,7 @@
     <copyright>© 2025 הקרנף - עם יואב רבינוביץ׳</copyright>
     <description>פודקאסט אקטואליה יומי בו בכל יום נגבש דעה מתקרנפת וכנראה לא נכונה על משהו שקרה בישראל</description>
     <image>
-      <url>https://megaphone.imgix.net/podcasts/00c10c78-c913-11ef-b047-cb01338cb9b6/image/65238820843463b51d905d6963d0c8b7.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</url>
+      <url>https://megaphone-images.spotifycdn.com/podcasts/00c10c78-c913-11ef-b047-cb01338cb9b6/image/65238820843463b51d905d6963d0c8b7.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</url>
       <title>הקרנף - עם יואב רבינוביץ׳</title>
       <link>https://www.buzzsprout.com/2418006</link>
     </image>
@@ -24,10 +24,1316 @@
       <itunes:name>בית הפודיום</itunes:name>
       <itunes:email>info@hapodium.com</itunes:email>
     </itunes:owner>
-    <itunes:image href="https://megaphone.imgix.net/podcasts/00c10c78-c913-11ef-b047-cb01338cb9b6/image/65238820843463b51d905d6963d0c8b7.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"/>
+    <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/00c10c78-c913-11ef-b047-cb01338cb9b6/image/65238820843463b51d905d6963d0c8b7.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"/>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
+    <item>
+      <title>פרק 522 - מעגל השו״ת | הקרנף</title>
+      <description>הקרנף מקיים סבב שו״ת עם מאמינו ממש כמו הליטאי שהוא
+
+
+
+רוצים גם לשלוח דעה למעגל הדעות? עשו זאת כאן (עד 30 שניות)
+
+יש לכם טיפ לקרנף? למה שלא תשלחו לו: hakarnaf@hapodium.com</description>
+      <pubDate>Thu, 17 Dec 2026 02:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>הקרנף מקיים סבב שו״ת עם מאמינו ממש כמו הליטאי שהוא
+
+
+
+רוצים גם לשלוח דעה למעגל הדעות? עשו זאת כאן (עד 30 שניות)
+
+יש לכם טיפ לקרנף? למה שלא תשלחו לו: hakarnaf@hapodium.com</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>הקרנף מקיים סבב שו״ת עם מאמינו ממש כמו הליטאי שהוא</p>
+<p><br></p>
+<p><a href="https://www.speakpipe.com/hakarnaf">רוצים גם לשלוח דעה למעגל הדעות? עשו זאת כאן (עד 30 שניות)</a></p>
+<p>יש לכם טיפ לקרנף? למה שלא תשלחו לו: hakarnaf@hapodium.com</p>]]>
+      </content:encoded>
+      <itunes:duration>1378</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[3b16f2a8-f9a8-11f1-935e-5f101f8352b2]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD1875908128.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 521 - הקלטות רונן בר | הקרנף</title>
+      <description>שוב הקלטות, שוב חדרים סגורים. העיקר שהקרנף מתפרנס ויכול לאכול... אטריות מחוממות!!!
+
+
+
+החברים מאינטרקטיב ישראל
+
+דעות למעגל הדעות 
+
+יש לכם טיפ לקרנף? hakarnaf@hapodium.com</description>
+      <pubDate>Wed, 16 Dec 2026 02:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>שוב הקלטות, שוב חדרים סגורים. העיקר שהקרנף מתפרנס ויכול לאכול... אטריות מחוממות!!!
+
+
+
+החברים מאינטרקטיב ישראל
+
+דעות למעגל הדעות 
+
+יש לכם טיפ לקרנף? hakarnaf@hapodium.com</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>שוב הקלטות, שוב חדרים סגורים. העיקר שהקרנף מתפרנס ויכול לאכול... אטריות מחוממות!!!</p>
+<p><br></p>
+<p><a href="https://hapod.ink/49iJmVK">החברים מאינטרקטיב ישראל</a></p>
+<p><a href="https://www.speakpipe.com/hakarnaf">דעות למעגל הדעות </a></p>
+<p>יש לכם טיפ לקרנף? hakarnaf@hapodium.com</p>]]>
+      </content:encoded>
+      <itunes:duration>1352</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[e0eba5b4-f8d8-11f1-af7c-cb52f5e15cc9]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD3879798110.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 520 - הכללים החדשים במשרד החוץ | הקרנף</title>
+      <description>יכול להיות שהסטנדרט המוסרי שמציבים לנו בעולם הוא גבוה, אבל הסטנדרט ששר החוץ לפיד מציב דווקא נראה לקרנף די נמוך
+
+
+
+לגלות מוצרים שווים באייהרב
+
+טקס הכניסה של בן גביר לתפקיד השר
+
+שלחו לי דעה למעגל הדעות</description>
+      <pubDate>Tue, 15 Dec 2026 02:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>יכול להיות שהסטנדרט המוסרי שמציבים לנו בעולם הוא גבוה, אבל הסטנדרט ששר החוץ לפיד מציב דווקא נראה לקרנף די נמוך
+
+
+
+לגלות מוצרים שווים באייהרב
+
+טקס הכניסה של בן גביר לתפקיד השר
+
+שלחו לי דעה למעגל הדעות</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>יכול להיות שהסטנדרט המוסרי שמציבים לנו בעולם הוא גבוה, אבל הסטנדרט ששר החוץ לפיד מציב דווקא נראה לקרנף די נמוך</p>
+<p><br></p>
+<p><a href="https://hapod.ink/iherbhapod">לגלות מוצרים שווים באייהרב</a></p>
+<p><a href="https://youtu.be/sruR6YlJ4PY">טקס הכניסה של בן גביר לתפקיד השר</a></p>
+<p><a href="יכול%20להיות%20שהסטנדרט%20המוסרי%20שמציבים%20לנו%20בעולם%20הוא%20גבוה,%20אבל%20הסטנדרט%20ששר%20החוץ%20לפיד%20מציב%20דווקא%20נראה%20לקרנף%20די%20נמוך%20%20%20⁠לגלות%20מוצרים%20שווים%20באייהרב⁠%20⁠טקס%20הכניסה%20של%20בן%20גביר%20לתפקיד%20השר⁠%20https://www.speakpipe.com/hakarnaf⁠https://www.speakpipe.com/hakarnaf⁠">שלחו לי דעה למעגל הדעות</a></p>]]>
+      </content:encoded>
+      <itunes:duration>1184</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[9d0ffef4-f7f1-11f1-bf2e-23c4a738d82d]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD4694779875.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 519 - איש לא נשך כלב | הקרנף</title>
+      <description>הקרנף צפה בערוץ 14 וגילה שכשאין עימות בין מתיישבים לצבא זה לא רק חדשות, אלא גם מעורר תקווה. ובכן, בקרנף זה כמובן לא עורר
+
+
+
+החברים מאינטראקטיב ישראל 
+
+תשלחו לי דעה למעגל הדעות
+
+תעשו לי קיצי במייל hakarnaf@hapodium.com</description>
+      <pubDate>Mon, 14 Dec 2026 05:59:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>הקרנף צפה בערוץ 14 וגילה שכשאין עימות בין מתיישבים לצבא זה לא רק חדשות, אלא גם מעורר תקווה. ובכן, בקרנף זה כמובן לא עורר
+
+
+
+החברים מאינטראקטיב ישראל 
+
+תשלחו לי דעה למעגל הדעות
+
+תעשו לי קיצי במייל hakarnaf@hapodium.com</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>הקרנף צפה בערוץ 14 וגילה שכשאין עימות בין מתיישבים לצבא זה לא רק חדשות, אלא גם מעורר תקווה. ובכן, בקרנף זה כמובן לא עורר</p>
+<p><br></p>
+<p><a href=":https://hapod.ink/49iJmVK">החברים מאינטראקטיב ישראל </a></p>
+<p><a href="https://www.speakpipe.com/hakarnaf">תשלחו לי דעה למעגל הדעות</a></p>
+<p>תעשו לי קיצי במייל hakarnaf@hapodium.com</p>]]>
+      </content:encoded>
+      <itunes:duration>1307</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[c6d27b58-f734-11f1-b841-d3895c0dbaae]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD3916769445.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 518 - ניהול נשי | הקרנף</title>
+      <description>גם הקרנף בעד ניהול נשי, אבל יכול להיות כשאומרים לנו ״ניהול נשי״ בעצם מתכוונים ל״דף המסרים של ממשלת השינוי״? 
+
+
+
+דעה למעגל הדעות - כאן
+
+טיפ לקרנף? - כאן: hakarnaf@hapodium.com</description>
+      <pubDate>Sun, 13 Dec 2026 02:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>גם הקרנף בעד ניהול נשי, אבל יכול להיות כשאומרים לנו ״ניהול נשי״ בעצם מתכוונים ל״דף המסרים של ממשלת השינוי״? 
+
+
+
+דעה למעגל הדעות - כאן
+
+טיפ לקרנף? - כאן: hakarnaf@hapodium.com</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>גם הקרנף בעד ניהול נשי, אבל יכול להיות כשאומרים לנו ״ניהול נשי״ בעצם מתכוונים ל״דף המסרים של ממשלת השינוי״? </p>
+<p><br></p>
+<p>דעה למעגל הדעות - <a href="https://www.speakpipe.com/hakarnaf">כאן</a></p>
+<p>טיפ לקרנף? - כאן: hakarnaf@hapodium.com</p>]]>
+      </content:encoded>
+      <itunes:duration>1283</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[3d6dde36-f67e-11f1-9d20-6f97e9ab7ea9]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD7723045586.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 517 - הנרות הללו שלוסי מדליקה | הקרנף</title>
+      <description>ישראל כל כך הצליחה שערבים התחילו להדליק נרות. מסתבר שרק הקרנף חושב שזו הצלחה (טוב, לא רק הוא)
+
+
+
+לגלות מוצרים שווים באייהרבדעה למעגל הדעות
+
+יש לכם טיפ לקרנף? פה: hakarnaf@hapodium.com</description>
+      <pubDate>Thu, 10 Dec 2026 00:18:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>ישראל כל כך הצליחה שערבים התחילו להדליק נרות. מסתבר שרק הקרנף חושב שזו הצלחה (טוב, לא רק הוא)
+
+
+
+לגלות מוצרים שווים באייהרבדעה למעגל הדעות
+
+יש לכם טיפ לקרנף? פה: hakarnaf@hapodium.com</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>ישראל כל כך הצליחה שערבים התחילו להדליק נרות. מסתבר שרק הקרנף חושב שזו הצלחה (טוב, לא רק הוא)</p>
+<p><br></p>
+<p><a href="https://hapod.ink/iherbhapod⁠">לגלות מוצרים שווים באייהרב<br></a><a href="https://www.speakpipe.com/hakarnaf">דעה למעגל הדעות</a></p>
+<p>יש לכם טיפ לקרנף? פה: hakarnaf@hapodium.com</p>]]>
+      </content:encoded>
+      <itunes:duration>1321</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[4989d584-f42c-11f1-906f-4359d68797dd]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD3902728014.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 516 - המונופול על המידע הביטחוני | הקרנף</title>
+      <description>לפי שר ביטחון כץ גדי איזנקוט מיהר להכריז על ממשלה כדי לא לתקוף באיראן. הקרנף חושב שהתשובה פשוטה יותר
+
+
+
+דעה למעגל הדעות? כאן
+
+יש לכם טיפ לקרנף? שלחו ל: hakarnaf@hapodium.com</description>
+      <pubDate>Wed, 09 Dec 2026 02:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>לפי שר ביטחון כץ גדי איזנקוט מיהר להכריז על ממשלה כדי לא לתקוף באיראן. הקרנף חושב שהתשובה פשוטה יותר
+
+
+
+דעה למעגל הדעות? כאן
+
+יש לכם טיפ לקרנף? שלחו ל: hakarnaf@hapodium.com</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>לפי שר ביטחון כץ גדי איזנקוט מיהר להכריז על ממשלה כדי לא לתקוף באיראן. הקרנף חושב שהתשובה פשוטה יותר</p>
+<p><br></p>
+<p><a href="https://www.speakpipe.com/hakarnaf">דעה למעגל הדעות? כאן</a></p>
+<p>יש לכם טיפ לקרנף? שלחו ל: hakarnaf@hapodium.com</p>]]>
+      </content:encoded>
+      <itunes:duration>1284</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[33b01f38-f356-11f1-b873-a3fa4a3ea0fd]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD6335170580.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 515 - למה הכל חמוד | הקרנף</title>
+      <description>הקרנף חושב שהכל חמוד. כן, גם אתה.
+
+
+
+דעה למעגל הדעות? יאללה למה לא
+
+טיפ לקרנף? שלחו לכאן: hakarnaf@hapodium.com</description>
+      <pubDate>Tue, 08 Dec 2026 02:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>הקרנף חושב שהכל חמוד. כן, גם אתה.
+
+
+
+דעה למעגל הדעות? יאללה למה לא
+
+טיפ לקרנף? שלחו לכאן: hakarnaf@hapodium.com</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>הקרנף חושב שהכל חמוד. כן, גם אתה.</p>
+<p><br></p>
+<p><a href="https://www.speakpipe.com/hakarnaf">דעה למעגל הדעות? יאללה למה לא</a></p>
+<p>טיפ לקרנף? שלחו לכאן: hakarnaf@hapodium.com</p>]]>
+      </content:encoded>
+      <itunes:duration>1221</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[6bf7d49c-f24a-11f1-8e2e-93e2a8acabf0]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD9652805548.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 514 - העסקנים שמשגעים ת׳רבנים | הקרנף</title>
+      <description>מה עושים כשאי אפשר להאשים את הרבנים? אל דאגה, בשביל זה יש את העסקנים
+
+
+
+לגלות מוצרים שווים באייהרב
+
+
+
+לשלוח דעה למעגל הדעות 
+
+
+
+ואם יש לכם טיפ לקרנף: hakarnaf@hapodium.com</description>
+      <pubDate>Mon, 07 Dec 2026 02:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>מה עושים כשאי אפשר להאשים את הרבנים? אל דאגה, בשביל זה יש את העסקנים
+
+
+
+לגלות מוצרים שווים באייהרב
+
+
+
+לשלוח דעה למעגל הדעות 
+
+
+
+ואם יש לכם טיפ לקרנף: hakarnaf@hapodium.com</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>מה עושים כשאי אפשר להאשים את הרבנים? אל דאגה, בשביל זה יש את העסקנים</p>
+<p><br></p>
+<p><a href="https://hapod.ink/iherbhapod">לגלות מוצרים שווים באייהרב</a></p>
+<p><br></p>
+<p><a href="https://www.speakpipe.com/hakarnaf">לשלוח דעה למעגל הדעות </a></p>
+<p><br></p>
+<p>ואם יש לכם טיפ לקרנף: hakarnaf@hapodium.com</p>]]>
+      </content:encoded>
+      <itunes:duration>1400</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[db8f1f9e-f1b0-11f1-bbe2-b768537247d5]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD2877706408.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 513 - כבוד בין גנבים | הקרנף</title>
+      <description>הקרנף חושב שבנט הוא דביל. נכון, הוא גם נוכל, אבל הוא בטח לא היחיד
+
+
+
+אחלה אינטרקטיב ישראל
+
+רוצים לשלוח דעה למעגל הדעות? זה כאן
+
+יש לכם טיפ לקרנף? שלחו לו כאן hakarnaf@hapodium.com</description>
+      <pubDate>Sun, 06 Dec 2026 02:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>הקרנף חושב שבנט הוא דביל. נכון, הוא גם נוכל, אבל הוא בטח לא היחיד
+
+
+
+אחלה אינטרקטיב ישראל
+
+רוצים לשלוח דעה למעגל הדעות? זה כאן
+
+יש לכם טיפ לקרנף? שלחו לו כאן hakarnaf@hapodium.com</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>הקרנף חושב שבנט הוא דביל. נכון, הוא גם נוכל, אבל הוא בטח לא היחיד</p>
+<p><br></p>
+<p><a href="https://hapod.ink/49iJmVK">אחלה אינטרקטיב ישראל</a></p>
+<p><a href="https://www.speakpipe.com/hakarnaf">רוצים לשלוח דעה למעגל הדעות? זה כאן</a></p>
+<p>יש לכם טיפ לקרנף? שלחו לו כאן hakarnaf@hapodium.com</p>]]>
+      </content:encoded>
+      <itunes:duration>1199</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[395bca9a-f0cc-11f1-b177-732914cb2ac2]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD7622747991.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 512 - דרכו לי על הנקניק | הקרנף</title>
+      <description>יום חמישי, ואתם יודעים מה זה אומר. מעגל הדעות! האם מותר להניח את התיק על המושב באוטובוס? מי צריך לעצור למי ברחוב? והאם לעומר אדם יש זכות לסגור את הזאפה? הקרנף שופט את הדעות שלכם ואתכם כבני אדם
+
+לגלות מוצרים שווים באייהרב
+
+לשלוח דעה למעגל הדעות
+
+
+
+יש לכם טיפ לקרנף? שלחו לו לכאן: hakarnaf@hapodium.com</description>
+      <pubDate>Thu, 03 Dec 2026 02:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>יום חמישי, ואתם יודעים מה זה אומר. מעגל הדעות! האם מותר להניח את התיק על המושב באוטובוס? מי צריך לעצור למי ברחוב? והאם לעומר אדם יש זכות לסגור את הזאפה? הקרנף שופט את הדעות שלכם ואתכם כבני אדם
+
+לגלות מוצרים שווים באייהרב
+
+לשלוח דעה למעגל הדעות
+
+
+
+יש לכם טיפ לקרנף? שלחו לו לכאן: hakarnaf@hapodium.com</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>יום חמישי, ואתם יודעים מה זה אומר. מעגל הדעות! האם מותר להניח את התיק על המושב באוטובוס? מי צריך לעצור למי ברחוב? והאם לעומר אדם יש זכות לסגור את הזאפה? הקרנף שופט את הדעות שלכם ואתכם כבני אדם</p>
+<p><a href="לגלות%20מוצרים%20שווים%20באייהרב%20%20https://hapod.ink/iherbhapod">לגלות מוצרים שווים באייהרב</a></p>
+<p><a href="https://www.speakpipe.com/hakarnaf">לשלוח דעה למעגל הדעות</a></p>
+<p><br></p>
+<p>יש לכם טיפ לקרנף? שלחו לו לכאן: hakarnaf@hapodium.com</p>]]>
+      </content:encoded>
+      <itunes:duration>1752</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[8b9e063e-ee7d-11f1-a53b-fb7bbbd3b668]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD9754299763.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 511 - המכבי ששלק אותי | הקרנף</title>
+      <description>מסתבר שאנחנו במלחמה של מכבים נגד מתייוונים, והכל מבוסס על גוזמא שלא לומר שקר. הקרנף מנסה למנוע את מלחמת האזרחים בכוחו הדל
+
+
+
+שלחו דעה למעגל הדעות
+
+יש לכם משהו מעניין לספר לי? אז כאן:
+
+hakarnaf@hapodium.com</description>
+      <pubDate>Wed, 02 Dec 2026 02:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>מסתבר שאנחנו במלחמה של מכבים נגד מתייוונים, והכל מבוסס על גוזמא שלא לומר שקר. הקרנף מנסה למנוע את מלחמת האזרחים בכוחו הדל
+
+
+
+שלחו דעה למעגל הדעות
+
+יש לכם משהו מעניין לספר לי? אז כאן:
+
+hakarnaf@hapodium.com</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>מסתבר שאנחנו במלחמה של מכבים נגד מתייוונים, והכל מבוסס על גוזמא שלא לומר שקר. הקרנף מנסה למנוע את מלחמת האזרחים בכוחו הדל</p>
+<p><br></p>
+<p><a href="https://www.speakpipe.com/hakarnaf">שלחו דעה למעגל הדעות</a></p>
+<p>יש לכם משהו מעניין לספר לי? אז כאן:</p>
+<p>hakarnaf@hapodium.com</p>]]>
+      </content:encoded>
+      <itunes:duration>1371</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[b144bb96-edd1-11f1-9370-03f1d2555519]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD8904255529.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 510 - זה הכל הצגה | הקרנף</title>
+      <description>איזו עקיצה גדי עשה לביבי אתם חייבים לשמוע. הקרנף מלווה את המגעים להקמת הממשלה ועוד
+
+יאללה תפתחו חשבון באינטרקטיב ישראל
+
+תשלחו דעה למעגל הדעות
+
+
+
+יש לכם טיפ לקרנף? תכתבו לי ב hakarnaf@hapodium.com</description>
+      <pubDate>Tue, 01 Dec 2026 02:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>איזו עקיצה גדי עשה לביבי אתם חייבים לשמוע. הקרנף מלווה את המגעים להקמת הממשלה ועוד
+
+יאללה תפתחו חשבון באינטרקטיב ישראל
+
+תשלחו דעה למעגל הדעות
+
+
+
+יש לכם טיפ לקרנף? תכתבו לי ב hakarnaf@hapodium.com</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>איזו עקיצה גדי עשה לביבי אתם חייבים לשמוע. הקרנף מלווה את המגעים להקמת הממשלה ועוד</p>
+<p><a href="החברים%20מאינטראקטיב%20ישראל%20%20https://hapod.ink/49iJmVK">יאללה תפתחו חשבון באינטרקטיב ישראל</a></p>
+<p><a href="https://www.speakpipe.com/hakarnaf">תשלחו דעה למעגל הדעות</a></p>
+<p><br></p>
+<p>יש לכם טיפ לקרנף? תכתבו לי ב hakarnaf@hapodium.com</p>]]>
+      </content:encoded>
+      <itunes:duration>1219</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[88ea568c-ed1e-11f1-9e36-835170f2b33f]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD7614491195.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title> פרק 509 - העם בשדות | הקרנף</title>
+      <description>מה אתם, קודם יהודים או קודם ישראלים? הטענה היא שבימין רואים את עצמם קודם כל יהודים. הקרנף לא חושב שזה נכון
+
+
+
+שלחו דעה למעגל הדעות</description>
+      <pubDate>Mon, 30 Nov 2026 02:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>מה אתם, קודם יהודים או קודם ישראלים? הטענה היא שבימין רואים את עצמם קודם כל יהודים. הקרנף לא חושב שזה נכון
+
+
+
+שלחו דעה למעגל הדעות</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>מה אתם, קודם יהודים או קודם ישראלים? הטענה היא שבימין רואים את עצמם קודם כל יהודים. הקרנף לא חושב שזה נכון</p>
+<p><br></p>
+<p><a href="https://www.speakpipe.com/hakarnaf">שלחו דעה למעגל הדעות</a></p>]]>
+      </content:encoded>
+      <itunes:duration>1294</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[cb26c83e-ec2c-11f1-a4ee-430362548887]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD8003735845.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 508 - כמו ברווז | הקרנף</title>
+      <description>אם זה נראה כמו חדשות, אם זה נשמע כמו חדשות, ואם זה הולך כמו חדשות - אז מישהו ממש ניסה לגרום לנו לחשוב שזה חדשות. אבל מה זה בעצם?
+
+
+
+שלחו הודעה למעגל הדעות אם בא לכם</description>
+      <pubDate>Sun, 29 Nov 2026 02:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>אם זה נראה כמו חדשות, אם זה נשמע כמו חדשות, ואם זה הולך כמו חדשות - אז מישהו ממש ניסה לגרום לנו לחשוב שזה חדשות. אבל מה זה בעצם?
+
+
+
+שלחו הודעה למעגל הדעות אם בא לכם</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>אם זה נראה כמו חדשות, אם זה נשמע כמו חדשות, ואם זה הולך כמו חדשות - אז מישהו ממש ניסה לגרום לנו לחשוב שזה חדשות. אבל מה זה בעצם?</p>
+<p><br></p>
+<p><a href="https://www.speakpipe.com/hakarnaf">שלחו הודעה למעגל הדעות אם בא לכם </a></p>]]>
+      </content:encoded>
+      <itunes:duration>1184</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[b48fe06e-eb60-11f1-ad62-4fff94d51022]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD1732209895.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 507 - למה אתה לא יורד | הקרנף</title>
+      <description>מהי אמנות? האם מותר לכבוש שטח? ולמה להשאיר טיפ? הקרנף עונה לכל הדעות שלכם בני התמותה
+
+לגלות מוצרים שווים באייהרב
+
+לשלוח דעה למעגל הדעות</description>
+      <pubDate>Thu, 26 Nov 2026 02:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>מהי אמנות? האם מותר לכבוש שטח? ולמה להשאיר טיפ? הקרנף עונה לכל הדעות שלכם בני התמותה
+
+לגלות מוצרים שווים באייהרב
+
+לשלוח דעה למעגל הדעות</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>מהי אמנות? האם מותר לכבוש שטח? ולמה להשאיר טיפ? הקרנף עונה לכל הדעות שלכם בני התמותה</p>
+<p><a href="https://hapod.ink/iherbhapod">לגלות מוצרים שווים באייהרב</a></p>
+<p><a href="https://www.speakpipe.com/hakarnaf">לשלוח דעה למעגל הדעות</a></p>]]>
+      </content:encoded>
+      <itunes:duration>1406</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[80ab30e2-e916-11f1-a285-6f7956b9b898]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD4980878591.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 506 - ד״ר טיבי ומיסטר גיא | הקרנף</title>
+      <description>גיא הוכמן חטף מרפק מחבר הכנסת אחמד טיבי. ואולי זה באמת לא בסדר. אבל ויראלית? זה פרייסלס
+
+
+
+שלחו דעה למעגל הדעות</description>
+      <pubDate>Wed, 25 Nov 2026 02:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>גיא הוכמן חטף מרפק מחבר הכנסת אחמד טיבי. ואולי זה באמת לא בסדר. אבל ויראלית? זה פרייסלס
+
+
+
+שלחו דעה למעגל הדעות</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>גיא הוכמן חטף מרפק מחבר הכנסת אחמד טיבי. ואולי זה באמת לא בסדר. אבל ויראלית? זה פרייסלס</p>
+<p><br></p>
+<p><a href="https://www.speakpipe.com/hakarnaf">שלחו דעה למעגל הדעות</a></p>]]>
+      </content:encoded>
+      <itunes:duration>1354</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[d6a5f982-e849-11f1-bc98-9b976c0b09ec]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD1421060748.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 505 - כמו שרוזוולט עשה ליפנים | הקרנף</title>
+      <description>ח״כ אליעזר גולדשמידט טוען שהוא לא מצדיק את מה שרוזוולט עשה ליפנים. שזה אולי נכון, אבל לא תמיד נכון
+
+החברים מאינטרקטיב ישראל
+
+שלחו לי דעה מדהימה למעגל הדעות</description>
+      <pubDate>Tue, 24 Nov 2026 00:45:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>ח״כ אליעזר גולדשמידט טוען שהוא לא מצדיק את מה שרוזוולט עשה ליפנים. שזה אולי נכון, אבל לא תמיד נכון
+
+החברים מאינטרקטיב ישראל
+
+שלחו לי דעה מדהימה למעגל הדעות</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>ח״כ אליעזר גולדשמידט טוען שהוא לא מצדיק את מה שרוזוולט עשה ליפנים. שזה אולי נכון, אבל לא תמיד נכון</p>
+<p><a href="החברים%20מאינטראקטיב%20ישראל%20%20https://hapod.ink/49iJmVK">החברים מאינטרקטיב ישראל</a></p>
+<p><a href="https://www.speakpipe.com/hakarnaf">שלחו לי דעה מדהימה למעגל הדעות</a></p>]]>
+      </content:encoded>
+      <itunes:duration>1277</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[383ec14c-e7a0-11f1-8982-7be963f2fb75]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD3972103343.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 504 - איווט המתחרט | הקרנף</title>
+      <description>בסדר בסדר הבנו אביגדור ליברמן לא עומד בהבטחות הבחירות שלו. אבל למה הוא ממציא אותן מחדש?
+
+
+
+תשאירו לי כאן דעה למעגל הדעות</description>
+      <pubDate>Mon, 23 Nov 2026 02:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>בסדר בסדר הבנו אביגדור ליברמן לא עומד בהבטחות הבחירות שלו. אבל למה הוא ממציא אותן מחדש?
+
+
+
+תשאירו לי כאן דעה למעגל הדעות</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>בסדר בסדר הבנו אביגדור ליברמן לא עומד בהבטחות הבחירות שלו. אבל למה הוא ממציא אותן מחדש?</p>
+<p><br></p>
+<p><a href="https://www.speakpipe.com/hakarnaf">תשאירו לי כאן דעה למעגל הדעות</a></p>]]>
+      </content:encoded>
+      <itunes:duration>1146</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[50378552-e6b2-11f1-9c27-5b960ff8ac7f]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD4632523152.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 503 - זה לא ספין, שוב | הקרנף</title>
+      <description>הקריאה לממשלת אחדות היא לא ספין, ולא בפעם הראשונה. ממש כמו ראיון עם ירדנה ארזי
+
+לגלות מוצרים שווים באייהרב
+
+שלחו דעה למעגל הדעות</description>
+      <pubDate>Sun, 22 Nov 2026 02:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>הקריאה לממשלת אחדות היא לא ספין, ולא בפעם הראשונה. ממש כמו ראיון עם ירדנה ארזי
+
+לגלות מוצרים שווים באייהרב
+
+שלחו דעה למעגל הדעות</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>הקריאה לממשלת אחדות היא לא ספין, ולא בפעם הראשונה. ממש כמו ראיון עם ירדנה ארזי</p>
+<p><a href="לגלות%20מוצרים%20שווים%20באייהרב%20%20https://hapod.ink/iherbhapod">לגלות מוצרים שווים באייהרב</a></p>
+<p><a href="https://www.speakpipe.com/hakarnaf">שלחו דעה למעגל הדעות</a></p>]]>
+      </content:encoded>
+      <itunes:duration>1134</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[95a27d48-e605-11f1-99eb-4f646848df5c]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD9302298823.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 502 - לאסור על הפצת שקרים | הקרנף</title>
+      <description>יום חמישי ואתם יודעים מה זה אומר! מעגל הדעות. האם דגים זה צמחוני? למה אין שעון בנתב״ג? ומי הכוכב האמיתי של הפודקאסט? הצטרפו למעגל!
+
+החברים מאינטראקטיב ישראל
+
+שלחו דעה למעגל הדעות</description>
+      <pubDate>Thu, 19 Nov 2026 02:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>יום חמישי ואתם יודעים מה זה אומר! מעגל הדעות. האם דגים זה צמחוני? למה אין שעון בנתב״ג? ומי הכוכב האמיתי של הפודקאסט? הצטרפו למעגל!
+
+החברים מאינטראקטיב ישראל
+
+שלחו דעה למעגל הדעות</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>יום חמישי ואתם יודעים מה זה אומר! מעגל הדעות. האם דגים זה צמחוני? למה אין שעון בנתב״ג? ומי הכוכב האמיתי של הפודקאסט? הצטרפו למעגל!</p>
+<p><a href="החברים%20מאינטראקטיב%20ישראל%20%20https://hapod.ink/49iJmVK">החברים מאינטראקטיב ישראל</a></p>
+<p><a href="https://www.speakpipe.com/hakarnaf">שלחו דעה למעגל הדעות</a></p>]]>
+      </content:encoded>
+      <itunes:duration>1729</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[1b909c38-e399-11f1-a944-cb4838ca1cd3]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD2624495447.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 501 - חופות העצים השמאלניות בירושלים | הקרנף</title>
+      <description>אם רציתם ללכת בצל עצים בירושלים - אז באסה לכם! השירות ירד מהאוויר אחרי תחקיר מטורף של ערוץ 14
+
+לגלות מוצרים שווים באייהרב - עם קוד קופון Pod15 בקטגוריית המזון
+
+להקלטת דעה נכונה וצודקת לקרנף, עד 3⁠⁠⁠⁠⁠⁠0 שניות</description>
+      <pubDate>Wed, 18 Nov 2026 04:12:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>501</itunes:episode>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>אם רציתם ללכת בצל עצים בירושלים - אז באסה לכם! השירות ירד מהאוויר אחרי תחקיר מטורף של ערוץ 14
+
+לגלות מוצרים שווים באייהרב - עם קוד קופון Pod15 בקטגוריית המזון
+
+להקלטת דעה נכונה וצודקת לקרנף, עד 3⁠⁠⁠⁠⁠⁠0 שניות</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>אם רציתם ללכת בצל עצים בירושלים - אז באסה לכם! השירות ירד מהאוויר אחרי תחקיר מטורף של ערוץ 14</p>
+<p><a href="https://hapod.ink/iherbhapod">לגלות מוצרים שווים באייהרב - עם קוד קופון Pod15 בקטגוריית המזון</a><br></p>
+<p><br><a href="https://www.speakpipe.com/hakarnaf">להקלטת דעה נכונה וצודקת לקרנף, עד 3⁠</a>⁠⁠⁠⁠<a href="https://www.speakpipe.com/hakarnaf">⁠0 שניות</a></p>
+<p><br></p>
+<p><br></p>]]>
+      </content:encoded>
+      <itunes:duration>1306</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[3f43a548-e2c3-11f1-a21c-13a019944410]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD7096553157.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 500 - הפוטץ׳ | הקרנף</title>
+      <description>לכבוד חצי מילניום, פרק גנרי לחלוטין של הקרנף שמתעלם מהצביעות המטורפת של גוש השינוי, ומוכיח שהקרנף אינו אלא תמונת ראי לערוץ 14, אבל מהמראות האלה שעושות לך גוף שמן
+⁠⁠⁠⁠⁠להקלטת דעה נכונה וצודקת לקרנף, עד 30 שניות⁠</description>
+      <pubDate>Tue, 17 Nov 2026 01:38:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>500</itunes:episode>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>לכבוד חצי מילניום, פרק גנרי לחלוטין של הקרנף שמתעלם מהצביעות המטורפת של גוש השינוי, ומוכיח שהקרנף אינו אלא תמונת ראי לערוץ 14, אבל מהמראות האלה שעושות לך גוף שמן
+⁠⁠⁠⁠⁠להקלטת דעה נכונה וצודקת לקרנף, עד 30 שניות⁠</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>לכבוד חצי מילניום, פרק גנרי לחלוטין של הקרנף שמתעלם מהצביעות המטורפת של גוש השינוי, ומוכיח שהקרנף אינו אלא תמונת ראי לערוץ 14, אבל מהמראות האלה שעושות לך גוף שמן
+<a href="https://www.speakpipe.com/hakarnaf">⁠⁠⁠⁠⁠להקלטת דעה נכונה וצודקת לקרנף, עד 30 שניות⁠</a></p>]]>
+      </content:encoded>
+      <itunes:duration>1379</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[9d7e42fe-e227-11f1-896c-b7fcd0fb5611]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD9562280672.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 499 - הפגנת חוסר מודעות | הקרנף</title>
+      <description>חבר הכנסת אלישע מדן הלך להפגין מול הכנסת בדרישה לאחדות. כן כן הוא גיבור ישראל אני יודע!!! אני לא חושב שהוא ציני!!! אבל הקרנף (חזרתי לגוף שלישי) רק רוצה להסביר מה לדעתו הוא יכול לעשות שיעזור אפילו יותר
+⁠⁠⁠⁠להקלטת דעה נכונה וצודקת לקרנף, עד 30 שניות⁠
+
+אינטראקטיב ישראל</description>
+      <pubDate>Mon, 16 Nov 2026 02:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>499</itunes:episode>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>חבר הכנסת אלישע מדן הלך להפגין מול הכנסת בדרישה לאחדות. כן כן הוא גיבור ישראל אני יודע!!! אני לא חושב שהוא ציני!!! אבל הקרנף (חזרתי לגוף שלישי) רק רוצה להסביר מה לדעתו הוא יכול לעשות שיעזור אפילו יותר
+⁠⁠⁠⁠להקלטת דעה נכונה וצודקת לקרנף, עד 30 שניות⁠
+
+אינטראקטיב ישראל</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>חבר הכנסת אלישע מדן הלך להפגין מול הכנסת בדרישה לאחדות. כן כן הוא גיבור ישראל אני יודע!!! אני לא חושב שהוא ציני!!! אבל הקרנף (חזרתי לגוף שלישי) רק רוצה להסביר מה לדעתו הוא יכול לעשות שיעזור אפילו יותר
+<a href="https://www.speakpipe.com/hakarnaf">⁠⁠⁠⁠להקלטת דעה נכונה וצודקת לקרנף, עד 30 שניות⁠</a></p>
+<p><a href="https://hapod.ink/49iJmVK">אינטראקטיב ישראל</a></p>]]>
+      </content:encoded>
+      <itunes:duration>1353</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[e0b1f4c8-e144-11f1-8e4a-f32f13435b76]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD1782530593.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 498 - מרקיזנו יא קוקבלוק | הקרנף</title>
+      <description>כשהמזכיר הצבאי נשאר בחדר, זה סימן שלא גולשים לפוליטיקה. או שמא…? מסתבר, שוב, שהתודעה שלכם מפורצלצת
+
+
+⁠⁠⁠להקלטת דעה נכונה וצודקת לקרנף, עד 30 שניות⁠
+
+אייהרב עם קוד קופון Pod15</description>
+      <pubDate>Sun, 15 Nov 2026 00:44:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>498</itunes:episode>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>כשהמזכיר הצבאי נשאר בחדר, זה סימן שלא גולשים לפוליטיקה. או שמא…? מסתבר, שוב, שהתודעה שלכם מפורצלצת
+
+
+⁠⁠⁠להקלטת דעה נכונה וצודקת לקרנף, עד 30 שניות⁠
+
+אייהרב עם קוד קופון Pod15</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>כשהמזכיר הצבאי נשאר בחדר, זה סימן שלא גולשים לפוליטיקה. או שמא…? מסתבר, שוב, שהתודעה שלכם מפורצלצת</p>
+<p>
+<a href="https://www.speakpipe.com/hakarnaf">⁠⁠⁠להקלטת דעה נכונה וצודקת לקרנף, עד 30 שניות⁠</a></p>
+<p><a href="https://hapod.ink/iherbhapod">אייהרב עם קוד קופון Pod15</a></p>]]>
+      </content:encoded>
+      <itunes:duration>1347</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[11b67274-e078-11f1-bf47-7b0052acb596]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD1142081140.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 497 - הפוליטיקה המתוקה של הסבתא האשכנזיה | הקרנף</title>
+      <description>הקרנף קורא לטאטא הכל מתחת לשטיח, כמו שאנחנו עושים בכל מקרה
+⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠יש לכם טיפ לקרנף? ספרו לו במייל⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</description>
+      <pubDate>Thu, 12 Nov 2026 02:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>497</itunes:episode>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>הקרנף קורא לטאטא הכל מתחת לשטיח, כמו שאנחנו עושים בכל מקרה
+⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠יש לכם טיפ לקרנף? ספרו לו במייל⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>הקרנף קורא לטאטא הכל מתחת לשטיח, כמו שאנחנו עושים בכל מקרה
+<a href="mailto:hakarnaf@hapodium.com">⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠יש לכם טיפ לקרנף? ספרו לו במייל⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</a></p>
+<p><br></p>]]>
+      </content:encoded>
+      <itunes:duration>1492</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[4c7c5c02-de0c-11f1-9fc0-d73f686926b5]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD8384404395.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 496 - גזוסטרה גזוסטרה גזוסטרה | הקרנף</title>
+      <description>הקרנף מסביר למה באמת אסור לדעתו וזו רק דעתו ללכת לממשלת אחדות
+
+אינטראקטיב ישראל</description>
+      <pubDate>Wed, 11 Nov 2026 02:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>496</itunes:episode>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>הקרנף מסביר למה באמת אסור לדעתו וזו רק דעתו ללכת לממשלת אחדות
+
+אינטראקטיב ישראל</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>הקרנף מסביר למה באמת אסור לדעתו וזו רק דעתו ללכת לממשלת אחדות</p>
+<p><a href="https://hapod.ink/49iJmVK">אינטראקטיב ישראל</a></p>]]>
+      </content:encoded>
+      <itunes:duration>1393</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[f63d62c8-dd66-11f1-910e-bbb774f518e9]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD9465307086.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 495 - הרביץ היהודית היחידה בעולם | הקרנף</title>
+      <description>כל האולפנים מחו על זכותה של יהודית רביץ לשנות את דעתה ל… מה בעצם
+
+אייהרב עם קוד קופון Pod15</description>
+      <pubDate>Tue, 10 Nov 2026 02:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>611</itunes:episode>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>כל האולפנים מחו על זכותה של יהודית רביץ לשנות את דעתה ל… מה בעצם
+
+אייהרב עם קוד קופון Pod15</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>כל האולפנים מחו על זכותה של יהודית רביץ לשנות את דעתה ל… מה בעצם</p>
+<p><a href="https://hapod.ink/iherbhapod">אייהרב עם קוד קופון Pod15</a></p>]]>
+      </content:encoded>
+      <itunes:duration>1343</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[72fe4204-dc82-11f1-b0c6-9b79bbaa7182]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD2515405338.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 494 - האקדח הקטן של זיני | הקרנף</title>
+      <description>הקרנף מסביר למה כתב ההגנה של ראש השב״כ זיני שמסביר מדוע דיבר בשבח תקינות הליך הבחירות, הוא כתב אישום כלפי עצמו
+
+⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠יש לכם טיפ לקרנף? ספרו לו במייל⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</description>
+      <pubDate>Mon, 09 Nov 2026 01:59:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>494</itunes:episode>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>הקרנף מסביר למה כתב ההגנה של ראש השב״כ זיני שמסביר מדוע דיבר בשבח תקינות הליך הבחירות, הוא כתב אישום כלפי עצמו
+
+⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠יש לכם טיפ לקרנף? ספרו לו במייל⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>הקרנף מסביר למה כתב ההגנה של ראש השב״כ זיני שמסביר מדוע דיבר בשבח תקינות הליך הבחירות, הוא כתב אישום כלפי עצמו</p>
+<p><a href="mailto:hakarnaf@hapodium.com">⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠יש לכם טיפ לקרנף? ספרו לו במייל⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</a></p>
+<p><br></p>]]>
+      </content:encoded>
+      <itunes:duration>1299</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[38b45ae4-dbe1-11f1-a594-9721aa708189]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD3412679171.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 493 - אחדות ימנית רחבה | הקרנף</title>
+      <description>נתניהו קורא לממשלת אחדות אבל מוכר את אותו מקרר באריזה כל כך שונה
+
+אינטראקטיב ישראל</description>
+      <pubDate>Sun, 08 Nov 2026 02:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>493</itunes:episode>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>נתניהו קורא לממשלת אחדות אבל מוכר את אותו מקרר באריזה כל כך שונה
+
+אינטראקטיב ישראל</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>נתניהו קורא לממשלת אחדות אבל מוכר את אותו מקרר באריזה כל כך שונה</p>
+<p><a href="https://hapod.ink/49iJmVK">אינטראקטיב ישראל</a></p>]]>
+      </content:encoded>
+      <itunes:duration>1236</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[16818920-db13-11f1-a590-47a1d82e6477]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD6426556992.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 492 - המדינאי הצליח והחולה מת | הקרנף</title>
+      <description>בחירות האמצע בארצות הברית הובילו למפלה אדירה של טראמפ ושל הרפובליקנים בגלל המלחמה עם ישראל באיראן. אז הקרנף אומר את דעתו, וזו רק דעתו, על המדיניות של ביבי, ולמה אין לו מתחרים
+
+אייהרב עם קוד קופון Pod15</description>
+      <pubDate>Thu, 05 Nov 2026 02:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>492</itunes:episode>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>בחירות האמצע בארצות הברית הובילו למפלה אדירה של טראמפ ושל הרפובליקנים בגלל המלחמה עם ישראל באיראן. אז הקרנף אומר את דעתו, וזו רק דעתו, על המדיניות של ביבי, ולמה אין לו מתחרים
+
+אייהרב עם קוד קופון Pod15</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>בחירות האמצע בארצות הברית הובילו למפלה אדירה של טראמפ ושל הרפובליקנים בגלל המלחמה עם ישראל באיראן. אז הקרנף אומר את דעתו, וזו רק דעתו, על המדיניות של ביבי, ולמה אין לו מתחרים</p>
+<p><a href="https://hapod.ink/iherbhapod">אייהרב עם קוד קופון Pod15</a></p>]]>
+      </content:encoded>
+      <itunes:duration>1450</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[73c7f76c-d89e-11f1-bbb8-6708f5498685]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD4101650255.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 491 - סוגרים את הברז הביטחוני | הקרנף</title>
+      <description>קצת אסקפיזם מזה שאנחנו הולכים למות עכשיו - הקרנף עוסק בזה שאנחנו הולכים למות בעתיד. כנראה. טראמפ הודיע שהוא סוגר את הברז הביטחוני. מה זה אומר? כרגיל, תלוי באיזה ערוץ צפיתם
+
+⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠יש לכם טיפ לקרנף? ספרו לו במייל⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</description>
+      <pubDate>Wed, 04 Nov 2026 02:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>491</itunes:episode>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>קצת אסקפיזם מזה שאנחנו הולכים למות עכשיו - הקרנף עוסק בזה שאנחנו הולכים למות בעתיד. כנראה. טראמפ הודיע שהוא סוגר את הברז הביטחוני. מה זה אומר? כרגיל, תלוי באיזה ערוץ צפיתם
+
+⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠יש לכם טיפ לקרנף? ספרו לו במייל⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>קצת אסקפיזם מזה שאנחנו הולכים למות עכשיו - הקרנף עוסק בזה שאנחנו הולכים למות בעתיד. כנראה. טראמפ הודיע שהוא סוגר את הברז הביטחוני. מה זה אומר? כרגיל, תלוי באיזה ערוץ צפיתם</p>
+<p><a href="mailto:hakarnaf@hapodium.com">⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠יש לכם טיפ לקרנף? ספרו לו במייל⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</a></p>
+<p><br></p>]]>
+      </content:encoded>
+      <itunes:duration>1222</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[ab0fec52-d7db-11f1-abb6-a347808a2899]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD4737083053.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 490 - הרצפה של הבחירות עקומה | הקרנף</title>
+      <description>לא חשוב מה יגידו בליכוד על גניבת הבחירות, הם מעולם לא התכוונו לתת לזה צאנס. הקרנף מעלה זכרונות
+⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠יש לכם טיפ לקרנף? ספרו לו במייל⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</description>
+      <pubDate>Tue, 03 Nov 2026 02:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>490</itunes:episode>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>לא חשוב מה יגידו בליכוד על גניבת הבחירות, הם מעולם לא התכוונו לתת לזה צאנס. הקרנף מעלה זכרונות
+⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠יש לכם טיפ לקרנף? ספרו לו במייל⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>לא חשוב מה יגידו בליכוד על גניבת הבחירות, הם מעולם לא התכוונו לתת לזה צאנס. הקרנף מעלה זכרונות
+<a href="mailto:hakarnaf@hapodium.com">⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠יש לכם טיפ לקרנף? ספרו לו במייל⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</a></p>
+<p><br></p>]]>
+      </content:encoded>
+      <itunes:duration>1356</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[a7e5435e-d724-11f1-91b0-cfb1d5d4f112]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD4231426482.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 489 - דלתות מסתוביבור | הקרנף</title>
+      <description>הקרנף חוזר אחורה בזמן כדי להציל את כולנו
+
+⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠יש לכם טיפ לקרנף? ספרו לו במייל⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</description>
+      <pubDate>Mon, 02 Nov 2026 02:58:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>489</itunes:episode>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>הקרנף חוזר אחורה בזמן כדי להציל את כולנו
+
+⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠יש לכם טיפ לקרנף? ספרו לו במייל⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>הקרנף חוזר אחורה בזמן כדי להציל את כולנו</p>
+<p><a href="mailto:hakarnaf@hapodium.com">⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠יש לכם טיפ לקרנף? ספרו לו במייל⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</a></p>
+<p><br></p>]]>
+      </content:encoded>
+      <itunes:duration>1344</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[54d03f54-d669-11f1-8276-a7e310a169c5]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD8638827845.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 488 - שוחד הבחירות הגדול הקטן | הקרנף</title>
+      <description>השב״כ פתח בחקירת שוחד בחירות במימון זר. זאת עובדה. אבל איך מדווחים על העובדה הזאת? הקרנף חושב מחדש על מקצוע העיתונות
+
+אייהרב עם קוד קופון Pod15</description>
+      <pubDate>Sun, 01 Nov 2026 02:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>488</itunes:episode>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>השב״כ פתח בחקירת שוחד בחירות במימון זר. זאת עובדה. אבל איך מדווחים על העובדה הזאת? הקרנף חושב מחדש על מקצוע העיתונות
+
+אייהרב עם קוד קופון Pod15</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>השב״כ פתח בחקירת שוחד בחירות במימון זר. זאת עובדה. אבל איך מדווחים על העובדה הזאת? הקרנף חושב מחדש על מקצוע העיתונות</p>
+<p><a href="https://hapod.ink/iherbhapod">אייהרב עם קוד קופון Pod15</a></p>]]>
+      </content:encoded>
+      <itunes:duration>1389</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[25ff681e-d595-11f1-88b7-8b561a9cacec]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD4028776411.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 487 - הנחמה המתוקה | הקרנף</title>
+      <description>זה מה שהקרנף מנסה לספר לעצמו כשהוא הולך לישון
+
+מקס
+ההחזר יינתן בצבירת נקודות ומימושן באתר MAX TRAVEL, בכפוף לתנאי השימוש והתקנונים. צבירת קאשבק באתר לתקופה קצובה כמצוין בתקנון | אי עמידה בפירעון האשראי עלול לגרור חיוב בריבית פיגורים והליכי הוצאה לפועל. בכפוף לתנאי ההצטרפות ולאישור המלווה: מקס.</description>
+      <pubDate>Thu, 29 Oct 2026 03:33:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>487</itunes:episode>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>זה מה שהקרנף מנסה לספר לעצמו כשהוא הולך לישון
+
+מקס
+ההחזר יינתן בצבירת נקודות ומימושן באתר MAX TRAVEL, בכפוף לתנאי השימוש והתקנונים. צבירת קאשבק באתר לתקופה קצובה כמצוין בתקנון | אי עמידה בפירעון האשראי עלול לגרור חיוב בריבית פיגורים והליכי הוצאה לפועל. בכפוף לתנאי ההצטרפות ולאישור המלווה: מקס.</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>זה מה שהקרנף מנסה לספר לעצמו כשהוא הולך לישון</p>
+<p><a href="https://bit.ly/3TT5iCx">מקס</a>
+ההחזר יינתן בצבירת נקודות ומימושן באתר MAX TRAVEL, בכפוף לתנאי השימוש והתקנונים. צבירת קאשבק באתר לתקופה קצובה כמצוין בתקנון | אי עמידה בפירעון האשראי עלול לגרור חיוב בריבית פיגורים והליכי הוצאה לפועל. בכפוף לתנאי ההצטרפות ולאישור המלווה: מקס.</p>]]>
+      </content:encoded>
+      <itunes:duration>1293</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[833d1f60-d349-11f1-87f5-af6d4e32d8f8]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD1358157247.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 486 - יום הבחירות שלא חוויתם | הקרנף</title>
+      <description>הקרנף צפה כל היום בערוץ 14 כדי שאתם לא תצטרכו וכדי שהוא יבין מה קורה פה באונה השניה של המדינה
+
+אייהרב עם קוד קופון Pod15</description>
+      <pubDate>Wed, 28 Oct 2026 02:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>486</itunes:episode>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>הקרנף צפה כל היום בערוץ 14 כדי שאתם לא תצטרכו וכדי שהוא יבין מה קורה פה באונה השניה של המדינה
+
+אייהרב עם קוד קופון Pod15</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>הקרנף צפה כל היום בערוץ 14 כדי שאתם לא תצטרכו וכדי שהוא יבין מה קורה פה באונה השניה של המדינה</p>
+<p><a href="https://hapod.ink/iherbhapod">אייהרב עם קוד קופון Pod15</a></p>]]>
+      </content:encoded>
+      <itunes:duration>1236</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[a23cdbf4-d267-11f1-a05c-6fea279ce076]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD1085237010.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 485 - מעגל הדעות - לא ספיישל בחירות ויומולדת | הקרנף</title>
+      <description>הקרנף חוגג שנתיים, המדינה הולכת לבחירות, וכל המאמינים מתפשטים מכל מה שהם לובשים ומצטרפים למעגל הדעות לשמוע איזה עונש מגיע להם
+
+אינטראקטיב ישראל</description>
+      <pubDate>Tue, 27 Oct 2026 02:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>485</itunes:episode>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>הקרנף חוגג שנתיים, המדינה הולכת לבחירות, וכל המאמינים מתפשטים מכל מה שהם לובשים ומצטרפים למעגל הדעות לשמוע איזה עונש מגיע להם
+
+אינטראקטיב ישראל</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>הקרנף חוגג שנתיים, המדינה הולכת לבחירות, וכל המאמינים מתפשטים מכל מה שהם לובשים ומצטרפים למעגל הדעות לשמוע איזה עונש מגיע להם</p>
+<p><a href="https://hapod.ink/49iJmVK">אינטראקטיב ישראל</a></p>]]>
+      </content:encoded>
+      <itunes:duration>1787</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[4d111d9c-d17d-11f1-823b-8fdb46c8554c]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD7069896789.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 484 - מתפרקים מאחריות על הקרדיט | הקרנף</title>
+      <description>יום לפני הבחירות, הקרנף מדגים באותות ובמופתים איך האלימות ביהודה ושומרון היא עדות לא רק למדיניות של הממשלה, אלא גם לתפיסת העולם שלה לפיה אין ביכולתם להיות אחראים לשום דבר רע
+
+מקס
+ההחזר יינתן בצבירת נקודות ומימושן באתר MAX TRAVEL, בכפוף לתנאי השימוש והתקנונים. צבירת קאשבק באתר לתקופה קצובה כמצוין בתקנון | אי עמידה בפירעון האשראי עלול לגרור חיוב בריבית פיגורים והליכי הוצאה לפועל. בכפוף לתנאי ההצטרפות ולאישור המלווה: מקס.</description>
+      <pubDate>Mon, 26 Oct 2026 02:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>484</itunes:episode>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>יום לפני הבחירות, הקרנף מדגים באותות ובמופתים איך האלימות ביהודה ושומרון היא עדות לא רק למדיניות של הממשלה, אלא גם לתפיסת העולם שלה לפיה אין ביכולתם להיות אחראים לשום דבר רע
+
+מקס
+ההחזר יינתן בצבירת נקודות ומימושן באתר MAX TRAVEL, בכפוף לתנאי השימוש והתקנונים. צבירת קאשבק באתר לתקופה קצובה כמצוין בתקנון | אי עמידה בפירעון האשראי עלול לגרור חיוב בריבית פיגורים והליכי הוצאה לפועל. בכפוף לתנאי ההצטרפות ולאישור המלווה: מקס.</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>יום לפני הבחירות, הקרנף מדגים באותות ובמופתים איך האלימות ביהודה ושומרון היא עדות לא רק למדיניות של הממשלה, אלא גם לתפיסת העולם שלה לפיה אין ביכולתם להיות אחראים לשום דבר רע</p>
+<p><a href="https://bit.ly/3TT5iCx">מקס</a>
+ההחזר יינתן בצבירת נקודות ומימושן באתר MAX TRAVEL, בכפוף לתנאי השימוש והתקנונים. צבירת קאשבק באתר לתקופה קצובה כמצוין בתקנון | אי עמידה בפירעון האשראי עלול לגרור חיוב בריבית פיגורים והליכי הוצאה לפועל. בכפוף לתנאי ההצטרפות ולאישור המלווה: מקס.</p>]]>
+      </content:encoded>
+      <itunes:duration>1311</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[e3ce7426-d080-11f1-8de2-07ddd81efc7d]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD2769209993.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 483 - בני פרום דה בלוק(צ׳יין) | הקרנף</title>
+      <description>חושבים שנתניהו איבד את זה? להיפך. הקרנף חושב שהזקן דווקא מחובר למציאות יותר מכולם
+
+⁠⁠להקלטת דעה נכונה וצודקת לקרנף, עד 30 שניות
+
+אינטראקטיב ישראל</description>
+      <pubDate>Sun, 25 Oct 2026 02:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>חושבים שנתניהו איבד את זה? להיפך. הקרנף חושב שהזקן דווקא מחובר למציאות יותר מכולם
+
+⁠⁠להקלטת דעה נכונה וצודקת לקרנף, עד 30 שניות
+
+אינטראקטיב ישראל</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>חושבים שנתניהו איבד את זה? להיפך. הקרנף חושב שהזקן דווקא מחובר למציאות יותר מכולם</p>
+<p><a href="https://www.speakpipe.com/hakarnaf">⁠⁠להקלטת דעה נכונה וצודקת לקרנף, עד 30 שניות</a>
+
+<a href="https://hapod.ink/49iJmVK">אינטראקטיב ישראל</a></p>]]>
+      </content:encoded>
+      <itunes:duration>1229</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[7a4f7d42-cffe-11f1-a6c4-bff854e76e7a]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD2441224876.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 482 - הזכות לכבוד והחובה לכבד | הקרנף</title>
+      <description>ראש עיריית קריית שמונה השפיל את עצמו ותמך בנתניהו. הקרנף עם כתב הגנה על שליח ציבור בתקופת הביביזם
+⁠להקלטת דעה נכונה וצודקת לקרנף, עד 30 שניות
+
+אינטראקטיב ישראל
+
+⁠לאתר אייהרב עם קוד קופון Pod15⁠</description>
+      <pubDate>Thu, 22 Oct 2026 01:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>482</itunes:episode>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>ראש עיריית קריית שמונה השפיל את עצמו ותמך בנתניהו. הקרנף עם כתב הגנה על שליח ציבור בתקופת הביביזם
+⁠להקלטת דעה נכונה וצודקת לקרנף, עד 30 שניות
+
+אינטראקטיב ישראל
+
+⁠לאתר אייהרב עם קוד קופון Pod15⁠</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>ראש עיריית קריית שמונה השפיל את עצמו ותמך בנתניהו. הקרנף עם כתב הגנה על שליח ציבור בתקופת הביביזם
+<a href="https://www.speakpipe.com/hakarnaf">⁠להקלטת דעה נכונה וצודקת לקרנף, עד 30 שניות</a></p>
+<p><a href="https://hapod.ink/49iJmVK">אינטראקטיב ישראל</a></p>
+<p><a href="https://hapod.ink/iherbhapod">⁠לאתר אייהרב עם קוד קופון Pod15⁠</a>
+</p>]]>
+      </content:encoded>
+      <itunes:duration>1382</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[0283497c-cd99-11f1-b078-c7696f5b7c07]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD1764635271.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 481 - פרשן מגיש באופרה | הקרנף</title>
+      <description>קמפיין הליכוד לא מסתיר את פרשן מגיש. אבל מי שלא רואה ערוץ 14, אולי לא יודע את זה, וגם לא יודע למה הוא טס לוינה
+
+אינטראקטיב ישראל</description>
+      <pubDate>Wed, 21 Oct 2026 01:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>קמפיין הליכוד לא מסתיר את פרשן מגיש. אבל מי שלא רואה ערוץ 14, אולי לא יודע את זה, וגם לא יודע למה הוא טס לוינה
+
+אינטראקטיב ישראל</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>קמפיין הליכוד לא מסתיר את פרשן מגיש. אבל מי שלא רואה ערוץ 14, אולי לא יודע את זה, וגם לא יודע למה הוא טס לוינה</p>
+<p><a href="https://hapod.ink/49iJmVK">אינטראקטיב ישראל</a></p>]]>
+      </content:encoded>
+      <itunes:duration>1385</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[9cc5a09e-ccd0-11f1-9856-572cd72aafa2]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD5448613584.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 480 - ענף ייצוא ביבי | הקרנף</title>
+      <description>מילא זה שנתניהו חושב שאנחנו מטומטמים. זו בעיה שלנו. אבל למה הוא חושב שהאמריקאים מטומטמים? זו כבר הופכת לבעיה שלהם, ובעיה שלהם, זו בעיה שלנו. אוף הסתבכתי
+⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠לאתר של מקס⁠
+ההחזר יינתן בצבירת נקודות ומימושן באתר MAX TRAVEL, בכפוף לתנאי השימוש והתקנונים. צבירת קאשבק באתר לתקופה קצובה כמצוין בתקנון | אי עמידה בפירעון האשראי עלול לגרור חיוב בריבית פיגורים והליכי הוצאה לפועל. בכפוף לתנאי ההצטרפות ולאישור המלווה: מקס.</description>
+      <pubDate>Tue, 20 Oct 2026 01:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>480</itunes:episode>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>מילא זה שנתניהו חושב שאנחנו מטומטמים. זו בעיה שלנו. אבל למה הוא חושב שהאמריקאים מטומטמים? זו כבר הופכת לבעיה שלהם, ובעיה שלהם, זו בעיה שלנו. אוף הסתבכתי
+⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠לאתר של מקס⁠
+ההחזר יינתן בצבירת נקודות ומימושן באתר MAX TRAVEL, בכפוף לתנאי השימוש והתקנונים. צבירת קאשבק באתר לתקופה קצובה כמצוין בתקנון | אי עמידה בפירעון האשראי עלול לגרור חיוב בריבית פיגורים והליכי הוצאה לפועל. בכפוף לתנאי ההצטרפות ולאישור המלווה: מקס.</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>מילא זה שנתניהו חושב שאנחנו מטומטמים. זו בעיה שלנו. אבל למה הוא חושב שהאמריקאים מטומטמים? זו כבר הופכת לבעיה שלהם, ובעיה שלהם, זו בעיה שלנו. אוף הסתבכתי
+<a href="https://www.cover.co.il/">⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</a><a href="https://bit.ly/3TT5iCx">⁠⁠⁠⁠⁠⁠⁠⁠⁠לאתר של מקס⁠</a>
+ההחזר יינתן בצבירת נקודות ומימושן באתר MAX TRAVEL, בכפוף לתנאי השימוש והתקנונים. צבירת קאשבק באתר לתקופה קצובה כמצוין בתקנון | אי עמידה בפירעון האשראי עלול לגרור חיוב בריבית פיגורים והליכי הוצאה לפועל. בכפוף לתנאי ההצטרפות ולאישור המלווה: מקס.</p>]]>
+      </content:encoded>
+      <itunes:duration>1270</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[1f3d2dd8-cbc0-11f1-b14c-7f3f2f041419]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD6296425573.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 479 - קופיקו באולפן הפטריוטים | הקרנף</title>
+      <description>הקרנף נותן את הטייק המטורף שלו על סערת הקוף באמצעות פלפול מיותר שמגיע לאותה מסקנה כמו כולם
+⁠אינטראקטיב ישראל</description>
+      <pubDate>Mon, 19 Oct 2026 01:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>479</itunes:episode>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>הקרנף נותן את הטייק המטורף שלו על סערת הקוף באמצעות פלפול מיותר שמגיע לאותה מסקנה כמו כולם
+⁠אינטראקטיב ישראל</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>הקרנף נותן את הטייק המטורף שלו על סערת הקוף באמצעות פלפול מיותר שמגיע לאותה מסקנה כמו כולם
+<a href="https://hapod.ink/49iJmVK">⁠אינטראקטיב ישראל</a></p>
+<p><br></p>]]>
+      </content:encoded>
+      <itunes:duration>1753</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[3cc6f0c2-cb3f-11f1-ad1e-b319c5b57ca2]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD6376010551.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 478 - מי הוריד את מחירי הדיור | הקרנף</title>
+      <description>הזקן מתגאה בהורדת מחירי הדיור, והם אכן ירדו. אבל הם יש קשר סיבתי בין הממשלה לירידת מחירי הדיור?
+⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠קאבר</description>
+      <pubDate>Sun, 18 Oct 2026 01:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>478</itunes:episode>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>הזקן מתגאה בהורדת מחירי הדיור, והם אכן ירדו. אבל הם יש קשר סיבתי בין הממשלה לירידת מחירי הדיור?
+⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠קאבר</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>הזקן מתגאה בהורדת מחירי הדיור, והם אכן ירדו. אבל הם יש קשר סיבתי בין הממשלה לירידת מחירי הדיור?
+<a href="https://www.cover.co.il/">⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠קאבר</a></p>]]>
+      </content:encoded>
+      <itunes:duration>1509</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[a80a2f2c-ca70-11f1-a737-0f51b369f8d6]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD4471539116.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 477 - פה זה לא מודיעין (מצרי) | הקרנף</title>
+      <description>נתניהו טוען שהסתירו ממנו את ביקור ראש המודיעין המצרי, אבל בכלל לא בטוח שהוא היה כאן. בכל מקרה, הקרנף לא מאמין לו - שהוא כזה קטני⁠
+
+⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠לאתר של מקס
+ההחזר יינתן בצבירת נקודות ומימושן באתר MAX TRAVEL, בכפוף לתנאי השימוש והתקנונים. צבירת קאשבק באתר לתקופה קצובה כמצוין בתקנון | אי עמידה בפירעון האשראי עלול לגרור חיוב בריבית פיגורים והליכי הוצאה לפועל. בכפוף לתנאי ההצטרפות ולאישור המלווה: מקס.</description>
+      <pubDate>Thu, 15 Oct 2026 01:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>נתניהו טוען שהסתירו ממנו את ביקור ראש המודיעין המצרי, אבל בכלל לא בטוח שהוא היה כאן. בכל מקרה, הקרנף לא מאמין לו - שהוא כזה קטני⁠
+
+⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠לאתר של מקס
+ההחזר יינתן בצבירת נקודות ומימושן באתר MAX TRAVEL, בכפוף לתנאי השימוש והתקנונים. צבירת קאשבק באתר לתקופה קצובה כמצוין בתקנון | אי עמידה בפירעון האשראי עלול לגרור חיוב בריבית פיגורים והליכי הוצאה לפועל. בכפוף לתנאי ההצטרפות ולאישור המלווה: מקס.</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>נתניהו טוען שהסתירו ממנו את ביקור ראש המודיעין המצרי, אבל בכלל לא בטוח שהוא היה כאן. בכל מקרה, הקרנף לא מאמין לו - שהוא כזה קטני<a href="https://www.cover.co.il/">⁠</a></p>
+<p><a href="https://www.cover.co.il/">⁠⁠⁠⁠⁠⁠⁠⁠</a><a href="https://abroad.maxcampaigns.co.il/">⁠⁠⁠⁠⁠⁠⁠⁠לאתר של מקס</a>
+ההחזר יינתן בצבירת נקודות ומימושן באתר MAX TRAVEL, בכפוף לתנאי השימוש והתקנונים. צבירת קאשבק באתר לתקופה קצובה כמצוין בתקנון | אי עמידה בפירעון האשראי עלול לגרור חיוב בריבית פיגורים והליכי הוצאה לפועל. בכפוף לתנאי ההצטרפות ולאישור המלווה: מקס.</p>]]>
+      </content:encoded>
+      <itunes:duration>1483</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[8c10c008-c82a-11f1-aa21-9f6eac9652d1]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD7877554141.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 476 - כבר לא אור לגויים | הקרנף</title>
+      <description>הקרנף, הידוע גם בתור ״בעל האייפון״, כבר לא חושב שאנחנו צריכים להיות אור לגויים. אבל יש סטנדרט ממש ממש נמוך שאנחנו כן יכולים לעמוד בו. למשל, לא להזדעזע כשמצילים לב של ילד
+
+ה-AI של מידרג בוואטסאפ</description>
+      <pubDate>Wed, 14 Oct 2026 01:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>476</itunes:episode>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>הקרנף, הידוע גם בתור ״בעל האייפון״, כבר לא חושב שאנחנו צריכים להיות אור לגויים. אבל יש סטנדרט ממש ממש נמוך שאנחנו כן יכולים לעמוד בו. למשל, לא להזדעזע כשמצילים לב של ילד
+
+ה-AI של מידרג בוואטסאפ</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>הקרנף, הידוע גם בתור ״בעל האייפון״, כבר לא חושב שאנחנו צריכים להיות אור לגויים. אבל יש סטנדרט ממש ממש נמוך שאנחנו כן יכולים לעמוד בו. למשל, לא להזדעזע כשמצילים לב של ילד</p>
+<p><a href="https://midrag.s.gy/lotem">ה-AI של מידרג בוואטסאפ</a></p>
+<p><br></p>]]>
+      </content:encoded>
+      <itunes:duration>1799</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[abea7468-c768-11f1-9870-637a30a5e285]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD2601470149.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 475 - מנסים בכוח עוד גרבוז | הקרנף</title>
+      <description>נתניהו מנסה לדחוף גרבוז חדשה. זה כבר כל כך חוזר על עצמו שזה מתחיל לשעמם
+⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠לאתר אייהרב, עם קוד הטבה Pod15⁠⁠⁠</description>
+      <pubDate>Tue, 13 Oct 2026 01:25:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>475</itunes:episode>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>נתניהו מנסה לדחוף גרבוז חדשה. זה כבר כל כך חוזר על עצמו שזה מתחיל לשעמם
+⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠לאתר אייהרב, עם קוד הטבה Pod15⁠⁠⁠</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>נתניהו מנסה לדחוף גרבוז חדשה. זה כבר כל כך חוזר על עצמו שזה מתחיל לשעמם
+<a href="https://hapod.ink/iherbhapod">⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠לאתר אייהרב, עם קוד הטבה Pod15⁠⁠⁠</a>
+</p>]]>
+      </content:encoded>
+      <itunes:duration>1476</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[f35790e8-c6a4-11f1-9ad5-2793c1062830]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD8823364418.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 474 - פרסום ראשון: עשיתי ת׳עבודה שלי | הקרנף</title>
+      <description>לקראת הבחירות מספרים לנו על אזהרות של המשטרה ותרחישים מיוחדים, אבל הקרנף תוהה אם לא מדובר פשוט באנשים שעושים את העבודה שלהם
+
+⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠יש לכם טיפ לקרנף? ספרו לו במייל⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</description>
+      <pubDate>Mon, 12 Oct 2026 01:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>474</itunes:episode>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>לקראת הבחירות מספרים לנו על אזהרות של המשטרה ותרחישים מיוחדים, אבל הקרנף תוהה אם לא מדובר פשוט באנשים שעושים את העבודה שלהם
+
+⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠יש לכם טיפ לקרנף? ספרו לו במייל⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>לקראת הבחירות מספרים לנו על אזהרות של המשטרה ותרחישים מיוחדים, אבל הקרנף תוהה אם לא מדובר פשוט באנשים שעושים את העבודה שלהם</p>
+<p><a href="mailto:hakarnaf@hapodium.com">⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠יש לכם טיפ לקרנף? ספרו לו במייל⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</a></p>
+<p><br></p>]]>
+      </content:encoded>
+      <itunes:duration>1383</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[77ddcefe-c5d3-11f1-a3a9-07d435335a14]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD3120792798.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 473 - כל הארץ דגלים דגלים | הקרנף</title>
+      <description>בציונות הדתית פצחו בקמפיין הנפת דגלים במדינה שכבר קמה. הקרנף תוהה מתי נתחיל לנהל את המדינה ונפסיק להקים אותה
+
+אינטראקטיב ישראל</description>
+      <pubDate>Sun, 11 Oct 2026 01:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>473</itunes:episode>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>בציונות הדתית פצחו בקמפיין הנפת דגלים במדינה שכבר קמה. הקרנף תוהה מתי נתחיל לנהל את המדינה ונפסיק להקים אותה
+
+אינטראקטיב ישראל</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>בציונות הדתית פצחו בקמפיין הנפת דגלים במדינה שכבר קמה. הקרנף תוהה מתי נתחיל לנהל את המדינה ונפסיק להקים אותה</p>
+<p><a href="https://hapod.ink/49iJmVK">אינטראקטיב ישראל</a></p>]]>
+      </content:encoded>
+      <itunes:duration>1270</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[186bd50e-c4ef-11f1-b759-4f40a7833b87]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD7058878263.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>פרק 472 - כבר נתנו להם רובים | הקרנף</title>
+      <description>בערוץ 14 מזהירים אותנו מהתכנית של איזנקוט לעזה. הקרנף מצא אנשים שדווקא יתמכו בה, ולא תאמינו מי. טוב אתם כן תאמינו
+⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠יש לכם טיפ לקרנף? ספרו לו במייל⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</description>
+      <pubDate>Thu, 08 Oct 2026 01:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>472</itunes:episode>
+      <itunes:author>בית הפודיום</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>בערוץ 14 מזהירים אותנו מהתכנית של איזנקוט לעזה. הקרנף מצא אנשים שדווקא יתמכו בה, ולא תאמינו מי. טוב אתם כן תאמינו
+⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠יש לכם טיפ לקרנף? ספרו לו במייל⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>בערוץ 14 מזהירים אותנו מהתכנית של איזנקוט לעזה. הקרנף מצא אנשים שדווקא יתמכו בה, ולא תאמינו מי. טוב אתם כן תאמינו
+<a href="mailto:hakarnaf@hapodium.com">⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠יש לכם טיפ לקרנף? ספרו לו במייל⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</a></p>
+<p><br></p>]]>
+      </content:encoded>
+      <itunes:duration>1361</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[f635d5f6-c297-11f1-95ac-939b9c24a498]]></guid>
+      <enclosure url="https://traffic.megaphone.fm/POLTD4575060703.mp3" length="0" type="audio/mpeg"/>
+    </item>
     <item>
       <title>פרק 471 - צבא שיש לו מדינה | הקרנף</title>
       <description>לכבוד שבעה באוקטובר, הקרנף סוגר את האפוס הגדול שלו על שכתוב ההיסטוריה מחדש. ראש הממשלה נתניהו טוען שעד שבעה באוקטובר היינו צבא שיש לו מדינה. ההיסטוריה, כמובן, מראה אחרת
